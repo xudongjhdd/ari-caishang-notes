@@ -613,5 +613,33 @@
       }
     ],
     "file": "交易心理学/2026-11-28-为什么我们这么爱听预测.md"
+  },
+  {
+    "title": "「我被套了」，这句话是不是也在套人？",
+    "line": "哲学",
+    "date": "2026-11-30",
+    "time": "16:54",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/419233961"
+    },
+    "quotes": [
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §7，George Long 英译",
+        "original": "Take away thy opinion, and then there is taken away the complaint, \"I have been harmed.\" Take away the complaint, \"I have been harmed,\" and the harm is taken away.",
+        "zh": "拿掉你的看法，「我受到了伤害」这句抱怨也就没了。拿掉「我受到了伤害」这句抱怨，伤害也就没了。",
+        "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
+        "note": "金句库 MA-02；2026-11-30 重新下载 MIT Classics 页面逐字核对。"
+      },
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §49 末，George Long 英译",
+        "original": "not that this is a misfortune, but that to bear it nobly is good fortune.",
+        "zh": "不是说这件事是不幸，而是能体面地承受它，才是幸运。",
+        "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
+        "note": "句中节选，完整句为 Remember too on every occasion which leads thee to vexation to apply this principle: not that this is a misfortune, but that to bear it nobly is good fortune.（正文转述前半为「遇到烦心事可以这样提醒自己」）。2026-11-30 逐字核对，新收入金句库 MA-06。"
+      }
+    ],
+    "file": "哲学/2026-11-30-「我被套了」这句话是不是也在套人.md"
   }
 ]

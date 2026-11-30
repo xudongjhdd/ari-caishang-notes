@@ -26,6 +26,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-11-30 | [「我被套了」，这句话是不是也在套人？](./哲学/2026-11-30-「我被套了」这句话是不是也在套人.md) | [雪球](https://xueqiu.com/9624362515/419233961) |
 | 2026-11-25 | [自选股里全是熟人，没有一个朋友](./哲学/2026-11-25-自选股里全是熟人没有一个朋友.md) | [雪球](https://xueqiu.com/9624362515/418510900) |
 | 2026-11-15 | [赚过又吐回去，到底亏了什么？](./哲学/2026-11-15-赚过又吐回去到底亏了什么.md) | [雪球](https://xueqiu.com/9624362515/416918522) |
 | 2026-11-11 | [还没跌就先慌，慌的到底是什么？](./哲学/2026-11-11-还没跌就先慌慌的到底是什么.md) | [雪球](https://xueqiu.com/9624362515/416437551) |
@@ -45,7 +46,7 @@
 
 ## 引用索引
 
-共 17 个出处，按被引用篇数排序。
+共 18 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -66,6 +67,7 @@
 | 霍华德·马克斯备忘录 Hindsight First, Please (2005) | 第1页，要点清单首条；第12页；第1页，HM-04 后的三条要点；第2页 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2005-10-17-hindsight-first-please-or-what-where-they-thinking.pdf) |
 | 霍华德·马克斯备忘录 Selling Out (2022) | 第2页；第5页，When Should Investors Sell? 一节；第5页 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/selling-out.pdf) |
 | 霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001) | 第1页，开头部分 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf) |
+| 马可·奥勒留《沉思录》(Meditations) | 第4卷 §7，George Long 英译；第4卷 §49 末，George Long 英译 | [「我被套了」，这句话是不是也在套人？](./哲学/2026-11-30-「我被套了」这句话是不是也在套人.md) | [链接](https://classics.mit.edu/Antoninus/meditations.4.four.html) |
 
 ## 说明
 
