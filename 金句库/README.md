@@ -11,17 +11,17 @@
 - 网上流传很广但在一手来源里找不到原句的，不收，列在文末「未收录」里。
 - 机器可读版本：[quotes.json](./quotes.json)。
 
-现有 65 条，最近核对 2026-11-25。
+现有 70 条，最近核对 2026-11-30。
 
 ## 按出处
 
 | 出处 | 条数 |
 |---|---|
-| [巴菲特致股东信](./巴菲特股东信.md) | 27 |
+| [巴菲特致股东信](./巴菲特股东信.md) | 31 |
 | [格雷厄姆](./格雷厄姆.md) | 1 |
 | [爱比克泰德《手册》](./爱比克泰德-手册.md) | 6 |
 | [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 9 |
-| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 5 |
+| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 6 |
 | [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 8 |
 | [行为金融论文](./行为金融论文.md) | 9 |
 
@@ -54,7 +54,7 @@
 | [BEH-08](./行为金融论文.md#beh-08) | a stock that is up in value is more than 50 percent more … | Odean (1998), Journal of Finance 53(5)，Table I 及正文 |
 | [BEH-09](./行为金融论文.md#beh-09) | For winners that are sold, the average excess return over … | Odean (1998), Journal of Finance 53(5)，正文 |
 
-### 哲学（20）
+### 哲学（21）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -78,13 +78,18 @@
 | [MA-03](./马可·奥勒留.md#ma-03) | If thou art pained by any external thing, it is not this … | 马可·奥勒留《沉思录》(Meditations)，第8卷 §47，George Long 英译 |
 | [MA-04](./马可·奥勒留.md#ma-04) | I have often wondered how it is that every man loves … | 马可·奥勒留《沉思录》(Meditations)，第12卷 §4，George Long 英译 |
 | [MA-05](./马可·奥勒留.md#ma-05) | Be like the promontory against which the waves continually … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49，George Long 英译 |
+| [MA-06](./马可·奥勒留.md#ma-06) | Remember too on every occasion which leads thee to vexation … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49 末，George Long 英译 |
 
-### 价值投资心法（23）
+### 价值投资心法（27）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
 | [BF-1977-01](./巴菲特股东信.md#bf-1977-01) | One of the lessons your management has learned - and, … | 巴菲特 1977 年致股东信，Insurance Underwriting 第3段末句 |
 | [BF-1977-02](./巴菲特股东信.md#bf-1977-02) | So much for single year snapshots as adequate portrayals of … | 巴菲特 1977 年致股东信，Insurance Investments 第3段末句 |
+| [BF-1978-01](./巴菲特股东信.md#bf-1978-01) | Such a grouping of Balance Sheet and Earnings items - some … | 巴菲特 1978 年致股东信，开头第2段 |
+| [BF-1978-02](./巴菲特股东信.md#bf-1978-02) | The problem, of course, is that our competitors are just as … | 巴菲特 1978 年致股东信，Textiles 一节第1段末句 |
+| [BF-1978-03](./巴菲特股东信.md#bf-1978-03) | The textile industry illustrates in textbook style how … | 巴菲特 1978 年致股东信，Textiles 一节第2段 |
+| [BF-1978-04](./巴菲特股东信.md#bf-1978-04) | We paid less than 100 cents on the dollar for the best … | 巴菲特 1978 年致股东信，Insurance Investments 一节，持仓表后讨论SAFECO的第2段 |
 | [BF-1987-01](./巴菲特股东信.md#bf-1987-01) | Without fail, Mr. Market appears daily and names a price at … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-02](./巴菲特股东信.md#bf-1987-02) | He doesn't mind being ignored. If his quotation is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-03](./巴菲特股东信.md#bf-1987-03) | Mr. Market is there to serve you, not to guide you. It is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
