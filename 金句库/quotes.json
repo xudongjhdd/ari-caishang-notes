@@ -130,6 +130,26 @@
     "line": "价值投资心法"
   },
   {
+    "id": "BF-1979-01",
+    "source": "巴菲特 1979 年致股东信",
+    "locator": "Textiles and Retailing 一节，谈 Waumbec 收购之后",
+    "original": "Both our operating and investment experience cause us to conclude that \"turnarounds\" seldom turn, and that the same energies and talent are much better employed in a good business purchased at a fair price than in a poor business purchased at a bargain price.",
+    "zh": "（译文）经营和投资两边的经验都让我们得出同一个结论：所谓「困境反转」，很少真的转过来；同样的精力和才能，用在合理价格买入的好生意上，远比用在便宜买来的烂生意上更值。",
+    "url": "https://www.berkshirehathaway.com/letters/1979.html",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "统计上很便宜，也可能是个错误：1979 年信里巴菲特承认买 Waumbec 纺织厂就是这样",
+      "可与 BF-1989-03 对照：后来那句「宁可以合理价格买好公司」，在这里已经有了雏形"
+    ],
+    "used_in": [],
+    "tags": [
+      "困境反转",
+      "好生意",
+      "便宜"
+    ],
+    "line": "价值投资心法"
+  },
+  {
     "id": "BF-1985-01",
     "source": "巴菲特 1985 年致股东信",
     "locator": "Shutdown of Textile Business",
@@ -482,7 +502,9 @@
       "为什么我们爱听预测：它给人一种能控制的错觉，巴菲特却把短期预测称作毒药",
       "可与 BF-1994-01、HM-01 对照：预测不了，但可以准备"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-06-爱听预测"
+    ],
     "tags": [
       "预测",
       "短期",
@@ -613,6 +635,26 @@
       "自知"
     ],
     "line": "价值投资心法"
+  },
+  {
+    "id": "BF-2000-01",
+    "source": "巴菲特 2000 年致股东信",
+    "locator": "Investments 一节，第13页，谈投资与投机的界线",
+    "original": "Nothing sedates rationality like large doses of effortless money.",
+    "zh": "（译文）没有什么比大剂量、不费力气得来的钱，更能把理性麻醉掉。",
+    "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "赚得太顺的时候，人不是更清醒，往往是更昏",
+      "同页把这种状态比成灰姑娘的舞会：知道再待下去会出事，还是不想离开"
+    ],
+    "used_in": [],
+    "tags": [
+      "赚钱效应",
+      "投机",
+      "理性"
+    ],
+    "line": "交易心理学"
   },
   {
     "id": "BF-2004-01",
@@ -799,6 +841,26 @@
     "tags": [
       "得失",
       "执念",
+      "斯多葛"
+    ],
+    "line": "哲学"
+  },
+  {
+    "id": "EP-07",
+    "source": "爱比克泰德《手册》(Enchiridion)",
+    "locator": "第15章，Elizabeth Carter 英译",
+    "original": "Is it not yet come? Don't stretch your desire towards it, but wait till it reaches you.",
+    "zh": "（译文）还没转到你面前吗？别把欲望伸过去，等它到了你再接。",
+    "url": "https://classics.mit.edu/Epictetus/epicench.html",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "机会还没轮到你，先别因为别人盘子里有菜就伸筷子",
+      "自选股里盯着还没看懂、也还没到合适价格的标的，和宴会上菜还没转到自己面前就伸手，是同一件事"
+    ],
+    "used_in": [],
+    "tags": [
+      "等待",
+      "欲望",
       "斯多葛"
     ],
     "line": "哲学"
@@ -999,6 +1061,26 @@
     "line": "哲学"
   },
   {
+    "id": "SE-10",
+    "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+    "locator": "第7封信 §1，Gummere 英译",
+    "original": "I never bring back home the same character that I took abroad with me.",
+    "zh": "（译文）我从来没有一次，能把出门时的那种心性原封不动地带回家。",
+    "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_7",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "看完热帖、进完股票群，人往往已经不是进去之前的那个人",
+      "塞涅卡说他避开人群，是因为还不能完全信任自己；行情热闹时更是如此"
+    ],
+    "used_in": [],
+    "tags": [
+      "从众",
+      "环境",
+      "斯多葛"
+    ],
+    "line": "哲学"
+  },
+  {
     "id": "MA-01",
     "source": "马可·奥勒留《沉思录》(Meditations)",
     "locator": "第2卷 §14，George Long 英译",
@@ -1123,6 +1205,26 @@
     "line": "哲学"
   },
   {
+    "id": "MA-07",
+    "source": "马可·奥勒留《沉思录》(Meditations)",
+    "locator": "第5卷 §16，George Long 英译",
+    "original": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+    "zh": "（译文）你惯常怎么想，心思就会变成什么样；灵魂是被思想染成的。",
+    "url": "https://classics.mit.edu/Antoninus/meditations.5.five.html",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "每天打开行情、刷评论区，这些惯常的想法会把判断慢慢染掉",
+      "想做一个更稳的投资者，也许先改每天在看的东西，而不是先改持仓"
+    ],
+    "used_in": [],
+    "tags": [
+      "习惯",
+      "注意力",
+      "斯多葛"
+    ],
+    "line": "哲学"
+  },
+  {
     "id": "HM-01",
     "source": "霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001)",
     "locator": "开头部分",
@@ -1134,7 +1236,9 @@
       "预测不了，但能准备：准备的是仓位和现金，不是答案",
       "「承认不知道」本身就是一种策略"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-06-爱听预测"
+    ],
     "tags": [
       "预测",
       "准备",
@@ -1282,11 +1386,55 @@
       "涨了怕回吐、跌了怕继续亏：两个方向都是被情绪推着卖",
       "同备忘录第3页还有一句：I'm not saying investors shouldn't sell appreciated assets and realize profits. But it certainly doesn't make sense to sell things just because they're up. 可与 BF-1988-02、处置效应对照"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-05-卖出理由"
+    ],
     "tags": [
       "处置效应",
       "持有",
       "情绪"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "HM-09",
+    "source": "霍华德·马克斯备忘录 Selling Out (2022)",
+    "locator": "第5页，When Should Investors Sell? 一节",
+    "original": "There certainly are good reasons for selling, but they have nothing to do with the fear of making mistakes, experiencing regret and looking bad. Rather, these reasons should be based on the outlook for the investment – not the psyche of the investor – and they have to be identified through hardheaded financial analysis, rigor and discipline.",
+    "zh": "（译文）卖出当然有好理由，但这些理由跟怕犯错、怕后悔、怕难看都没关系。它们应该建立在这笔投资的前景上，而不是投资者的心理上，并且得靠冷静的财务分析、严谨和纪律找出来。",
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/selling-out.pdf",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "先问「卖是因为这门生意变了，还是因为我自己难受了」",
+      "可与 HM-08 对照：涨了或跌了都不是理由；好理由要落到投资本身"
+    ],
+    "used_in": [
+      "心理-05-卖出理由"
+    ],
+    "tags": [
+      "卖出",
+      "情绪",
+      "纪律"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "HM-10",
+    "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014)",
+    "locator": "第8页",
+    "original": "Being too far ahead of your time is indistinguishable from being wrong.",
+    "zh": "（译文）领先时代太远，和错了，往往分不出来。",
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "买得便宜也不等于马上会涨；可以在地下室里躺很久，这段时间看起来就跟买错了一样",
+      "对了但太早，仍然可能熬不住：时机本身也是风险"
+    ],
+    "used_in": [],
+    "tags": [
+      "时机",
+      "耐心",
+      "被看傻"
     ],
     "line": "交易心理学"
   },
@@ -1466,6 +1614,26 @@
     ],
     "tags": [
       "处置效应"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-10",
+    "source": "Tversky & Kahneman (1974), Science 185(4157)",
+    "locator": "摘要（PubMed 记录），第三种启发式「调整与锚定」",
+    "original": "adjustment from an anchor, which is usually employed in numerical prediction when a relevant value is available.",
+    "zh": "（译文）从某个锚点出发再作调整：人们做数值估计时，通常会先抓住一个现成的相关数字。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+    "verified_on": "2026-12-02",
+    "angles": [
+      "52 周高点、自己的成本价、分析师目标价，都可能在不知不觉中变成锚",
+      "问一句「如果现在手里是现金，这个价我还会买吗」，就是在试着把锚拆掉"
+    ],
+    "used_in": [],
+    "tags": [
+      "锚定",
+      "启发式",
+      "判断偏差"
     ],
     "line": "交易心理学"
   }

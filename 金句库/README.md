@@ -11,23 +11,23 @@
 - 网上流传很广但在一手来源里找不到原句的，不收，列在文末「未收录」里。
 - 机器可读版本：[quotes.json](./quotes.json)。
 
-现有 70 条，最近核对 2026-11-30。
+现有 78 条，最近核对 2026-12-02。
 
 ## 按出处
 
 | 出处 | 条数 |
 |---|---|
-| [巴菲特致股东信](./巴菲特股东信.md) | 31 |
+| [巴菲特致股东信](./巴菲特股东信.md) | 33 |
 | [格雷厄姆](./格雷厄姆.md) | 1 |
-| [爱比克泰德《手册》](./爱比克泰德-手册.md) | 6 |
-| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 9 |
-| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 6 |
-| [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 8 |
-| [行为金融论文](./行为金融论文.md) | 9 |
+| [爱比克泰德《手册》](./爱比克泰德-手册.md) | 7 |
+| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 10 |
+| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 7 |
+| [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 10 |
+| [行为金融论文](./行为金融论文.md) | 10 |
 
 ## 按主题线
 
-### 交易心理学（22）
+### 交易心理学（26）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -37,6 +37,7 @@
 | [BF-1991-01](./巴菲特股东信.md#bf-1991-01) | Our stay-put behavior reflects our view that the stock … | 巴菲特 1991 年致股东信，Marketable Common Stocks |
 | [BF-1992-01](./巴菲特股东信.md#bf-1992-01) | We've long felt that the only value of stock forecasters is … | 巴菲特 1992 年致股东信，开头，谈到对未来十年市场回报的判断时 |
 | [BF-1994-01](./巴菲特股东信.md#bf-1994-01) | We will continue to ignore political and economic … | 巴菲特 1994 年致股东信，开篇部分（Ted Williams「happy zone」一段之后） |
+| [BF-2000-01](./巴菲特股东信.md#bf-2000-01) | Nothing sedates rationality like large doses of effortless … | 巴菲特 2000 年致股东信，Investments 一节，第13页，谈投资与投机的界线 |
 | [BF-2004-01](./巴菲特股东信.md#bf-2004-01) | Investors should remember that excitement and expenses are … | 巴菲特 2004 年致股东信，开篇部分（Sector Results 之前），谈个人投资者为何跑输 |
 | [HM-03](./霍华德·马克斯-备忘录.md#hm-03) | Non-consensus ideas have to be lonely. | 霍华德·马克斯备忘录 Dare to Be Great (2006)，谈非共识 |
 | [HM-04](./霍华德·马克斯-备忘录.md#hm-04) | Investors mustn't dwell excessively on recent experience. | 霍华德·马克斯备忘录 Hindsight First, Please (2005)，正文要点 |
@@ -44,6 +45,8 @@
 | [HM-06](./霍华德·马克斯-备忘录.md#hm-06) | Recent trends must not be counted on to continue unabated; … | 霍华德·马克斯备忘录 Hindsight First, Please (2005)，第12页 |
 | [HM-07](./霍华德·马克斯-备忘录.md#hm-07) | The first thing I remember learning at Wharton in 1963 was … | 霍华德·马克斯备忘录 Getting Lucky (2014)，第7页，谈随机性与决策 |
 | [HM-08](./霍华德·马克斯-备忘录.md#hm-08) | The more I've thought about it since writing Liquidity, the … | 霍华德·马克斯备忘录 Selling Out (2022)，第2页 |
+| [HM-09](./霍华德·马克斯-备忘录.md#hm-09) | There certainly are good reasons for selling, but they have … | 霍华德·马克斯备忘录 Selling Out (2022)，第5页，When Should Investors Sell? 一节 |
+| [HM-10](./霍华德·马克斯-备忘录.md#hm-10) | Being too far ahead of your time is indistinguishable from … | 霍华德·马克斯备忘录 Dare to Be Great II (2014)，第8页 |
 | [BEH-01](./行为金融论文.md#beh-01) | Individual investors who hold common stocks directly pay a … | Barber & Odean (2000), Journal of Finance 55(2)，摘要 |
 | [BEH-02](./行为金融论文.md#beh-02) | Overconfidence can explain high trading levels and the … | Barber & Odean (2000), Journal of Finance 55(2)，摘要 |
 | [BEH-03](./行为金融论文.md#beh-03) | First, investors are assumed to be 'loss averse' meaning … | Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1)，NBER 工作论文 w4369（1993）摘要 |
@@ -53,8 +56,9 @@
 | [BEH-07](./行为金融论文.md#beh-07) | has been labeled the disposition effect by Shefrin and … | Odean (1998), Journal of Finance 53(5)，引言首段 |
 | [BEH-08](./行为金融论文.md#beh-08) | a stock that is up in value is more than 50 percent more … | Odean (1998), Journal of Finance 53(5)，Table I 及正文 |
 | [BEH-09](./行为金融论文.md#beh-09) | For winners that are sold, the average excess return over … | Odean (1998), Journal of Finance 53(5)，正文 |
+| [BEH-10](./行为金融论文.md#beh-10) | adjustment from an anchor, which is usually employed in … | Tversky & Kahneman (1974), Science 185(4157)，摘要（PubMed 记录），第三种启发式「调整与锚定」 |
 
-### 哲学（21）
+### 哲学（24）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -64,6 +68,7 @@
 | [EP-04](./爱比克泰德-手册.md#ep-04) | Never say of anything, "I have lost it"; but, "I have … | 爱比克泰德《手册》(Enchiridion)，第11章，Elizabeth Carter 英译 |
 | [EP-05](./爱比克泰德-手册.md#ep-05) | If you want to improve, be content to be thought foolish … | 爱比克泰德《手册》(Enchiridion)，第13章，Elizabeth Carter 英译 |
 | [EP-06](./爱比克泰德-手册.md#ep-06) | While he gives it to you to possess, take care of it; but … | 爱比克泰德《手册》(Enchiridion)，第11章，Elizabeth Carter 英译，紧接 EP-04 之后 |
+| [EP-07](./爱比克泰德-手册.md#ep-07) | Is it not yet come? Don't stretch your desire towards it, … | 爱比克泰德《手册》(Enchiridion)，第15章，Elizabeth Carter 英译 |
 | [SE-01](./塞涅卡.md#se-01) | Nothing, Lucilius, is ours, except time. | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第1封信 §3，Gummere 英译 |
 | [SE-02](./塞涅卡.md#se-02) | There are more things, Lucilius, likely to frighten us than … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第13封信 §4，Gummere 英译 |
 | [SE-03](./塞涅卡.md#se-03) | "Cease to hope," he says, "and you will cease to fear." | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第5封信 §7，Gummere 英译（塞涅卡引赫卡同语） |
@@ -73,14 +78,16 @@
 | [SE-07](./塞涅卡.md#se-07) | It is precisely in times of immunity from care that the … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第18封信 §6，Gummere 英译 |
 | [SE-08](./塞涅卡.md#se-08) | If you would not have a man flinch when the crisis comes, … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第18封信 §6，Gummere 英译，紧接 SE-07 之后 |
 | [SE-09](./塞涅卡.md#se-09) | Everywhere means nowhere. When a person spends all his time … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第2封信 §2，Gummere 英译 |
+| [SE-10](./塞涅卡.md#se-10) | I never bring back home the same character that I took … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第7封信 §1，Gummere 英译 |
 | [MA-01](./马可·奥勒留.md#ma-01) | For the present is the only thing of which a man can be … | 马可·奥勒留《沉思录》(Meditations)，第2卷 §14，George Long 英译 |
 | [MA-02](./马可·奥勒留.md#ma-02) | Take away thy opinion, and then there is taken away the … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §7，George Long 英译 |
 | [MA-03](./马可·奥勒留.md#ma-03) | If thou art pained by any external thing, it is not this … | 马可·奥勒留《沉思录》(Meditations)，第8卷 §47，George Long 英译 |
 | [MA-04](./马可·奥勒留.md#ma-04) | I have often wondered how it is that every man loves … | 马可·奥勒留《沉思录》(Meditations)，第12卷 §4，George Long 英译 |
 | [MA-05](./马可·奥勒留.md#ma-05) | Be like the promontory against which the waves continually … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49，George Long 英译 |
 | [MA-06](./马可·奥勒留.md#ma-06) | Remember too on every occasion which leads thee to vexation … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49 末，George Long 英译 |
+| [MA-07](./马可·奥勒留.md#ma-07) | Such as are thy habitual thoughts, such also will be the … | 马可·奥勒留《沉思录》(Meditations)，第5卷 §16，George Long 英译 |
 
-### 价值投资心法（27）
+### 价值投资心法（28）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -90,6 +97,7 @@
 | [BF-1978-02](./巴菲特股东信.md#bf-1978-02) | The problem, of course, is that our competitors are just as … | 巴菲特 1978 年致股东信，Textiles 一节第1段末句 |
 | [BF-1978-03](./巴菲特股东信.md#bf-1978-03) | The textile industry illustrates in textbook style how … | 巴菲特 1978 年致股东信，Textiles 一节第2段 |
 | [BF-1978-04](./巴菲特股东信.md#bf-1978-04) | We paid less than 100 cents on the dollar for the best … | 巴菲特 1978 年致股东信，Insurance Investments 一节，持仓表后讨论SAFECO的第2段 |
+| [BF-1979-01](./巴菲特股东信.md#bf-1979-01) | Both our operating and investment experience cause us to … | 巴菲特 1979 年致股东信，Textiles and Retailing 一节，谈 Waumbec 收购之后 |
 | [BF-1987-01](./巴菲特股东信.md#bf-1987-01) | Without fail, Mr. Market appears daily and names a price at … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-02](./巴菲特股东信.md#bf-1987-02) | He doesn't mind being ignored. If his quotation is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-03](./巴菲特股东信.md#bf-1987-03) | Mr. Market is there to serve you, not to guide you. It is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
@@ -119,7 +127,6 @@
 | Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1. | 巴菲特 | 在核对过的致股东信（1985–1997、2004、2008–2010）里找不到这句，常见出处是采访和二手书转述，没有一手原文。 |
 | The stock market is a device for transferring money from the impatient to the patient. | 巴菲特 | 核对过的信件里没有这句。致股东信里能找到的是 1991 年的 "relocation center at which money is moved from the active to the patient"，已收为 BF-1991-01。 |
 | You have power over your mind – not outside events. Realize this, and you will find strength. | 马可·奥勒留 | George Long 英译本里找不到这句，像是现代改写，不是译文原句。意思相近的原文见 MA-03（第8卷 §47）。 |
-| Being too far ahead of your time is indistinguishable from being wrong. | 霍华德·马克斯 | 这次核对的几篇备忘录里没找到，暂时不收，找到原备忘录再补。 |
 | 芒格 1986 年哈佛学校毕业演讲、1994 年南加大「Elementary Worldly Wisdom」演讲里的句子 | 芒格 | 能找到的全文大多是转载，暂时没找到可靠的官方或出版方文本，这一批先不收。 |
 | Fischhoff (1975) 后见之明偏差论文摘要 | Fischhoff | 出版方（APA）页面打不开，摘要只在学术社交网站上看到，不算一手来源，暂缓。 |
 | 格雷厄姆《聪明的投资者》里「市场先生」寓言的原话 | 格雷厄姆 | 没有能正规核对的书页版本，所以不收原话；寓言内容可以参考巴菲特 1987 年信里的转述（BF-1987-01 至 03）。 |
