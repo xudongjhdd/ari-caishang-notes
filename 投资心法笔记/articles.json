@@ -641,5 +641,49 @@
       }
     ],
     "file": "哲学/2026-11-30-「我被套了」这句话是不是也在套人.md"
+  },
+  {
+    "title": "纪念巴菲特：一个读他股东信的人",
+    "line": "价值投资心法",
+    "date": "2026-12-02",
+    "time": "13:32",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/419524662"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 1977 年致股东信",
+        "locator": "Textile Operations 第1段",
+        "original": "We have mistakenly predicted better results in each of the last two years. This may say something about our forecasting abilities, the nature of the textile industry, or both.",
+        "zh": "过去两年我们都错误地预测会变好，这也许说明我们的预测能力有问题，或者纺织业本身有问题，或者两者都有。",
+        "url": "https://www.berkshirehathaway.com/letters/1977.html",
+        "note": "2026-12-02 逐字核对。"
+      },
+      {
+        "source": "巴菲特 1977 年致股东信",
+        "locator": "Insurance Underwriting 第3段末句",
+        "original": "One of the lessons your management has learned - and, unfortunately, sometimes re-learned - is the importance of being in businesses where tailwinds prevail rather than headwinds.",
+        "zh": "管理层学到的教训之一，遗憾的是有时还得再学一遍，就是要待在顺风的生意里，而不是逆风的生意里。",
+        "url": "https://www.berkshirehathaway.com/letters/1977.html",
+        "note": "金句库 BF-1977-01。"
+      },
+      {
+        "source": "伯克希尔 2026-12-01 公告（Greg Abel 悼词）",
+        "locator": "Warren Buffett, The Great American",
+        "original": "the best job in the world",
+        "zh": "世界上最好的工作",
+        "url": "https://berkshirehathaway.com/news/dec0126.pdf",
+        "note": "2026-12-02 核对；同文另有 teacher 一词。"
+      },
+      {
+        "source": "巴菲特 2026 年感恩节信",
+        "locator": "伯克希尔 2026-11-16 公告附信",
+        "original": "compounds, and at a better rate than anything Charlie and I ever bought.",
+        "zh": "善意是会复利的，而且复利的速度比我和查理买过的任何东西都好。",
+        "url": "https://berkshirehathaway.com/news/nov1626.pdf",
+        "note": "与 12-01 公告悼词引文一致。"
+      }
+    ],
+    "file": "价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md"
   }
 ]
