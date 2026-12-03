@@ -14,6 +14,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-03 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [雪球](https://xueqiu.com/9624362515/419667150) |
 | 2026-11-28 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [雪球](https://xueqiu.com/9624362515/419053428) |
 | 2026-11-26 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md) | [雪球](https://xueqiu.com/9624362515/418671390) · [知乎](https://zhuanlan.zhihu.com/p/2109208623918470818) |
 | 2026-11-16 | [「等回本就卖」，这个本是谁定的？](./交易心理学/2026-11-16-「等回本就卖」这个本是谁定的.md) | [雪球](https://xueqiu.com/9624362515/417004256) |
@@ -47,7 +48,7 @@
 
 ## 引用索引
 
-共 21 个出处，按被引用篇数排序。
+共 23 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -56,8 +57,10 @@
 | 巴菲特 1989 年致股东信 | Mistakes of the First Twenty-five Years (A Condensed Version)，Easy does it 一条；Mistakes of the First Twenty-five Years (A Condensed Version)，紧接上一句；Mistakes of the First Twenty-five Years (A Condensed Version)，one-foot hurdles 之后；Mistakes of the First Twenty-five Years (A Condensed Version)，第一条；Mistakes of the First Twenty-five Years (A Condensed Version)，第一条，紧接 Time is the friend 之后；同节第一条 | [圈子不必大，但边界得清楚](./价值投资心法/2026-11-13-圈子不必大但边界得清楚.md)<br>[「便宜」这件事，巴菲特说他学了好几遍](./价值投资心法/2026-11-17-「便宜」这件事巴菲特说他学了好几遍.md) | [链接](https://www.berkshirehathaway.com/letters/1989.html) |
 | 格雷厄姆《聪明的投资者》 | 第20章开头；第20章；第8章 The Investor and Market Fluctuations | [给生活留点余量，和买股票留安全边际是一回事](../思考/2026-11-05-给生活留点余量和买股票留安全边际是一回事/)<br>[市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接1](https://www.oreilly.com/library/view/the-intelligent-investor/9780061745171/text/9780061745171_Chapter_20.xhtml)<br>[链接2](https://futureblind.com/p/book-notes-benjamin-graham) |
 | 爱比克泰德《手册》(Enchiridion) | 第1章，Elizabeth Carter 英译；第5章，Elizabeth Carter 英译；第11章，Elizabeth Carter 英译 | [股价不归我管，那什么归我管？](./哲学/2026-11-10-股价不归我管那什么归我管.md)<br>[赚过又吐回去，到底亏了什么？](./哲学/2026-11-15-赚过又吐回去到底亏了什么.md) | [链接](https://classics.mit.edu/Epictetus/epicench.html) |
+| Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1) | 摘要（QJE 期刊页）；NBER 工作论文版 w4369（1993年5月）第3–4页，引言；NBER 工作论文版 w4369 第4页 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接1](https://academic.oup.com/qje/article/110/1/73/1859315)<br>[链接2](https://www.nber.org/system/files/working_papers/w4369/w4369.pdf) |
 | Odean (1998), Journal of Finance 53(5) | 引言首段；Table I 及正文；正文 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AreInvestorsReluctant.pdf) |
 | Shefrin & Statman (1985), Journal of Finance 40(3) | 摘要 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://doi.org/10.1111/j.1540-6261.1985.tb05002.x) |
+| Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2) | 摘要（QJE 期刊页） | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接](https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226) |
 | Tversky & Kahneman (1974), Science 185(4157) | 摘要 | [「等回本就卖」，这个本是谁定的？](./交易心理学/2026-11-16-「等回本就卖」这个本是谁定的.md) | [链接](https://doi.org/10.1126/science.185.4157.1124) |
 | 伯克希尔 2026-12-01 公告（Greg Abel 悼词） | Warren Buffett, The Great American | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/dec0126.pdf) |
 | 巴菲特 1977 年致股东信 | Textile Operations 第1段；Insurance Underwriting 第3段末句 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://www.berkshirehathaway.com/letters/1977.html) |

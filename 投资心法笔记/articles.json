@@ -685,5 +685,49 @@
       }
     ],
     "file": "价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md"
+  },
+  {
+    "title": "账户看得越勤，为什么越拿不住？",
+    "line": "交易心理学",
+    "date": "2026-12-03",
+    "time": "11:44",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/419667150"
+    },
+    "quotes": [
+      {
+        "source": "Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1)",
+        "locator": "摘要（QJE 期刊页）",
+        "original": "First, investors are assumed to be “loss averse,” meaning that they are distinctly more sensitive to losses than to gains. Second, even long-term investors are assumed to evaluate their portfolios frequently. We dub this combination “myopic loss aversion.” Using simulations, we find that the size of the equity premium is consistent with the previously estimated parameters of prospect theory if investors evaluate their portfolios annually.",
+        "zh": "正文转述：人对亏损比对同样多的盈利更敏感；哪怕打算拿很多年，人还是会频繁地给账户打分。模型模拟的结论是，如果投资者大约一年评估一次，股票溢价的大小就能对得上。",
+        "url": "https://academic.oup.com/qje/article/110/1/73/1859315",
+        "note": "2026-12-03 打开 QJE 期刊页摘要逐字核对；DOI 10.2307/2118511（Crossref 核对卷期页 110(1):73–92）。正文为中文转述，未加引号。"
+      },
+      {
+        "source": "Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1)",
+        "locator": "NBER 工作论文版 w4369（1993年5月）第3–4页，引言",
+        "original": "Samuelson asked a colleague whether he would be willing to accept the following bet: a 50% chance to win $200 and a 50% chance to lose $100. The colleague turned this bet down, but announced that he was happy to accept 100 such bets. ... \"I won't bet because I would feel the $100 loss more than the $200 gain.\" ... if Samuelson's colleague had this utility function he would turn down one bet but accept two or more as long as he didn't have to watch the bet being played out.",
+        "zh": "萨缪尔森问一个同事，一半机会赢200美元、一半机会输100美元，赌不赌？同事说不赌，因为输100的难受会比赢200的高兴更强烈；可要是赌100次，他愿意。亏损按盈利的2.5倍算，单独一把不划算，两把以上合起来看就划算了，前提是不用盯着每一把怎么开。",
+        "url": "https://www.nber.org/system/files/working_papers/w4369/w4369.pdf",
+        "note": "2026-12-03 下载 NBER 官网 PDF，渲染第3–4页图像逐字核对（文中效用函数为 x≥0 时 x、x<0 时 2.5x）。期刊版全文未能打开（付费），故定位写工作论文版。"
+      },
+      {
+        "source": "Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2)",
+        "locator": "摘要（QJE 期刊页）",
+        "original": "The investors who got the most frequent feedback (and thus the most information) took the least risk and earned the least money.",
+        "zh": "拿到反馈最频繁的那组人，信息最多，承担的风险却最少，赚的钱也最少。",
+        "url": "https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226",
+        "note": "2026-12-03 打开 QJE 期刊页摘要逐字核对；DOI 10.1162/003355397555226，Crossref 核对 112(2):647–661。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1)",
+        "locator": "NBER 工作论文版 w4369 第4页",
+        "original": "Of course, there is no way of demonstrating that one particular explanation is correct, so in this paper we perform various tests to determine whether our hypothesis is plausible.",
+        "note": "正文转述为「作者在工作论文版里也说，没法证明哪一种解释就一定对」。"
+      }
+    ],
+    "file": "交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md"
   }
 ]
