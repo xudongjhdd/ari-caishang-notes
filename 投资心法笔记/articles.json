@@ -729,5 +729,41 @@
       }
     ],
     "file": "交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md"
+  },
+  {
+    "title": "交易越勤，是看得更准，还是只是更自信？",
+    "line": "交易心理学",
+    "date": "2026-12-05",
+    "time": "07:37",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/419944005"
+    },
+    "quotes": [
+      {
+        "source": "Barber & Odean (2000), Journal of Finance 55(2)",
+        "locator": "摘要（Wiley/RePEc 页面；期刊 PDF 作者主页版第773页）",
+        "original": "Individual investors who hold common stocks directly pay a tremendous performance penalty for active trading. Of 66,465 households with accounts at a large discount broker during 1991 to 1996, those that trade most earn an annual return of 11.4 percent, while the market returns 17.9 percent. The average household earns an annual return of 16.4 percent, tilts its common stock investment toward high-beta, small, value stocks, and turns over 75 percent of its portfolio annually. Overconfidence can explain high trading levels and the resulting poor performance of individual investors. Our central message is that trading is hazardous to your wealth.",
+        "zh": "正文转述：1991–1996年，某大型折扣券商的66465个家庭账户里，交易最频繁的那档年化11.4%，同期市场17.9%；论文题目为「交易有害你的财富」。",
+        "url": "https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html",
+        "note": "2026-12-05 WebFetch 打开 RePEc 页面摘要逐字核对；另下载作者主页 PDF（faculty.haas.berkeley.edu/odean）与期刊版面一致。DOI 10.1111/0022-1082.00226（Crossref 核对 55(2):773–806）。"
+      },
+      {
+        "source": "Barber & Odean (2000), Journal of Finance 55(2)",
+        "locator": "第774页，引言",
+        "original": "On one hand, there is very little difference in the gross performance of households that trade frequently (with monthly turnover in excess of 8.8 percent) and those that trade infrequently. In contrast, households that trade frequently earn a net annualized geometric mean return of 11.4 percent, and those that trade infrequently earn 18.5 percent. ... Though liquidity, risk-based rebalancing, and taxes can explain some trading activity, we argue that it belies common sense that these motivations for trade, even in combination, can explain average annual turnover of more than 250 percent for those households that trade most.",
+        "zh": "正文转述：交易频繁与不频繁的家庭，扣成本前的毛收益差别很小；扣掉价差和佣金后，频繁组年化11.4%，不频繁组18.5%。流动性、再平衡、税能解释一部分交易，但很难解释交易最多那批家庭超过250%的年均换手率。",
+        "url": "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf",
+        "note": "2026-12-05 下载作者主页 PDF，pdftotext 取文逐字核对。"
+      },
+      {
+        "source": "Barber & Odean (2000), Journal of Finance 55(2)",
+        "locator": "结论部分（作者主页 PDF 第28页，约期刊第800页）",
+        "original": "We believe that these high levels of trading can be at least partly explained by a simple behavioral bias: People are overconfident, and overconfidence leads to too much trading.",
+        "zh": "我们相信，这么高的交易水平，至少有一部分可以用一个简单的行为偏差来解释：人们过度自信，而过度自信会导致交易太多。",
+        "url": "https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf",
+        "note": "2026-12-05 同上 PDF 逐字核对。正文引了后半句英文原文，并写明前面有「至少一部分」。"
+      }
+    ],
+    "file": "交易心理学/2026-12-05-交易越勤是看得更准还是只是更自信.md"
   }
 ]
