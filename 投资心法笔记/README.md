@@ -14,7 +14,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
-| 2026-12-05 | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-05-交易越勤是看得更准还是只是更自信.md) | [雪球](https://xueqiu.com/9624362515/419944005) |
+| 2026-12-06 | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [知乎](https://zhuanlan.zhihu.com/p/2112845486407401837) |
 | 2026-12-03 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [雪球](https://xueqiu.com/9624362515/419667150) |
 | 2026-11-28 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [雪球](https://xueqiu.com/9624362515/419053428) |
 | 2026-11-26 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md) | [雪球](https://xueqiu.com/9624362515/418671390) · [知乎](https://zhuanlan.zhihu.com/p/2109208623918470818) |
@@ -58,7 +58,7 @@
 | 巴菲特 1989 年致股东信 | Mistakes of the First Twenty-five Years (A Condensed Version)，Easy does it 一条；Mistakes of the First Twenty-five Years (A Condensed Version)，紧接上一句；Mistakes of the First Twenty-five Years (A Condensed Version)，one-foot hurdles 之后；Mistakes of the First Twenty-five Years (A Condensed Version)，第一条；Mistakes of the First Twenty-five Years (A Condensed Version)，第一条，紧接 Time is the friend 之后；同节第一条 | [圈子不必大，但边界得清楚](./价值投资心法/2026-11-13-圈子不必大但边界得清楚.md)<br>[「便宜」这件事，巴菲特说他学了好几遍](./价值投资心法/2026-11-17-「便宜」这件事巴菲特说他学了好几遍.md) | [链接](https://www.berkshirehathaway.com/letters/1989.html) |
 | 格雷厄姆《聪明的投资者》 | 第20章开头；第20章；第8章 The Investor and Market Fluctuations | [给生活留点余量，和买股票留安全边际是一回事](../思考/2026-11-05-给生活留点余量和买股票留安全边际是一回事/)<br>[市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接1](https://www.oreilly.com/library/view/the-intelligent-investor/9780061745171/text/9780061745171_Chapter_20.xhtml)<br>[链接2](https://futureblind.com/p/book-notes-benjamin-graham) |
 | 爱比克泰德《手册》(Enchiridion) | 第1章，Elizabeth Carter 英译；第5章，Elizabeth Carter 英译；第11章，Elizabeth Carter 英译 | [股价不归我管，那什么归我管？](./哲学/2026-11-10-股价不归我管那什么归我管.md)<br>[赚过又吐回去，到底亏了什么？](./哲学/2026-11-15-赚过又吐回去到底亏了什么.md) | [链接](https://classics.mit.edu/Epictetus/epicench.html) |
-| Barber & Odean (2000), Journal of Finance 55(2) | 摘要（Wiley/RePEc 页面；期刊 PDF 作者主页版第773页）；第774页，引言；结论部分（作者主页 PDF 第28页，约期刊第800页） | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-05-交易越勤是看得更准还是只是更自信.md) | [链接1](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)<br>[链接2](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf) |
+| Barber & Odean (2000), Journal of Finance 55(2) | 摘要（Wiley/RePEc 页面；期刊 PDF 作者主页版第773页）；第774页，引言；结论部分（作者主页 PDF 第28页，约期刊第800页） | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [链接1](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)<br>[链接2](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf) |
 | Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1) | 摘要（QJE 期刊页）；NBER 工作论文版 w4369（1993年5月）第3–4页，引言；NBER 工作论文版 w4369 第4页 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接1](https://academic.oup.com/qje/article/110/1/73/1859315)<br>[链接2](https://www.nber.org/system/files/working_papers/w4369/w4369.pdf) |
 | Odean (1998), Journal of Finance 53(5) | 引言首段；Table I 及正文；正文 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AreInvestorsReluctant.pdf) |
 | Shefrin & Statman (1985), Journal of Finance 40(3) | 摘要 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://doi.org/10.1111/j.1540-6261.1985.tb05002.x) |
