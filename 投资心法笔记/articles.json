@@ -765,5 +765,41 @@
       }
     ],
     "file": "交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md"
+  },
+  {
+    "title": "研究了三个月的公司，为什么反而更难承认看错？",
+    "line": "哲学",
+    "date": "2026-12-07",
+    "time": "19:47",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420156435"
+    },
+    "quotes": [
+      {
+        "source": "Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes 35",
+        "locator": "摘要（第124页）",
+        "original": "The sunk cost effect is manifested in a greater tendency to continue an endeavor once an investment in money, effort, or time has been made. ... In a field study, customers who had initially paid more for a season subscription to a theater series attended more plays during the next 6 months, presumably because of their higher sunk cost in the season tickets. ... It is found that those who had incurred a sunk cost inflated their estimate of how likely a project was to succeed compared to the estimates of the same project by those who had not incurred a sunk cost. ... The sunk cost effect was not lessened by having taken prior courses in economics.",
+        "zh": "正文转述：钱、精力或时间一旦投入，人更倾向于继续做下去；剧院套票实验里付得多的人去得更多；投过钱的人对项目成功可能性估得更高；上过经济学课也没让这个效应减轻。",
+        "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf",
+        "note": "2026-12-05 WebFetch 打开 PDF（OCR 文本，摘要中 \"Evi dence\" 为 OCR 断词）逐字核对。DOI 10.1016/0749-5978(85)90049-4（Crossref 核对 35:124–140）。"
+      },
+      {
+        "source": "Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes 35",
+        "locator": "第125页引言；实验2（剧院）方法与结果",
+        "original": "The prior investment, which is motivating the present decision to continue, does so despite the fact that it objectively should not influence the decision. ... One type was the normal price ticket ($15); the second was a ticket selling at a $2 discount; the third was selling at a $7 discount. ... The no-discount group used significantly more tickets (4.11) than both the $2 discount group (3.32) and the $7 discount group (3.29) ... The groups did not use significantly different numbers of tickets during the last half of the theater season",
+        "zh": "正文转述：1982–1983演出季，普通票15美元，另两组便宜2美元、7美元，票种事先随机排序；前半季（前五场）原价组平均用4.11张，两个折扣组3.32和3.29；后半季三组无显著差别。",
+        "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf",
+        "note": "2026-12-05 同上 PDF 全文逐字核对（OCR 连字符断词已还原）。正文数字 4.11/3.32/3.29、15 美元、1982–1983 均核到。"
+      },
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第2卷 §14，George Long 英译",
+        "original": "For a man cannot lose either the past or the future: for what a man has not, how can any one take this from him?",
+        "zh": "一个人既不会失去过去，也不会失去未来：因为一个人没有的东西，怎么可能有人从他手里拿走呢？",
+        "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+        "note": "2026-12-05 WebFetch 打开 MIT Classics 页面逐字核对。本段上下文讲的是人生长短，不是投资；正文已声明「我只是借来想一想」。"
+      }
+    ],
+    "file": "哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md"
   }
 ]
