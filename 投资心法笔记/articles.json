@@ -801,5 +801,57 @@
       }
     ],
     "file": "哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md"
+  },
+  {
+    "title": "钱来得太容易的那阵子，判断是从哪儿松的？",
+    "line": "交易心理学",
+    "date": "2026-12-08",
+    "time": "13:48",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420253702"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 2000 年致伯克希尔股东信",
+        "locator": "Investments 一节，PDF 第13页（印刷页码14），\"The line separating…\" 段第2句",
+        "original": "Nothing sedates rationality like large doses of effortless money.",
+        "zh": "没有什么比大把不费力气就到手的钱，更能让理性昏睡过去。",
+        "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+        "note": "2026-12-08 curl+pdftotext 逐字核对；HTML 版 https://www.berkshirehathaway.com/2000ar/2000letter.html 亦命中。金句库 BF-2000-01。"
+      },
+      {
+        "source": "巴菲特 2000 年致伯克希尔股东信",
+        "locator": "同段首句，PDF 第13页（印刷页码14）",
+        "original": "The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs.",
+        "zh": "投资和投机之间的那条线，从来就不清晰，当市场上大多数人最近都尝过胜利的滋味时，它会变得更模糊。",
+        "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+        "note": "2026-12-08 同上逐字核对。"
+      },
+      {
+        "source": "巴菲特 2000 年致伯克希尔股东信",
+        "locator": "同段末句（灰姑娘比喻），PDF 第13页（印刷页码14）",
+        "original": "They are dancing in a room in which the clocks have no hands.",
+        "zh": "他们跳舞的那个房间里，钟是没有指针的。",
+        "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+        "note": "2026-12-08 同上逐字核对。同段灰姑娘、南瓜和老鼠、午夜前几秒离开为转述，未加引号。"
+      },
+      {
+        "source": "巴菲特 2000 年致伯克希尔股东信",
+        "locator": "上一段（Now, speculation —…），PDF 第13页（印刷页码14）",
+        "original": "speculation — in which the focus is not on what an asset will produce but rather on what the next fellow will pay for it",
+        "zh": "正文转述：投机关注的不是一项资产能产出什么，而是下一个人愿意出多少钱接手。",
+        "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+        "note": "2026-12-08 逐字核对，正文为转述。"
+      },
+      {
+        "source": "Thaler & Johnson (1990), Management Science 36(6):643–660",
+        "locator": "摘要",
+        "original": "We also present data from real money experiments supporting a “house money effect” (increased risk seeking in the presence of a prior gain)",
+        "zh": "正文转述：用真钱做实验，发现人在之前赢过一笔之后更愿意冒险，叫 house money effect（「赌场的钱效应」为自译）。",
+        "url": "https://api.crossref.org/works/10.1287/mnsc.36.6.643",
+        "note": "2026-12-08 Crossref 出版商登记摘要逐字核对；DOI 10.1287/mnsc.36.6.643。INFORMS 原页被 Cloudflare 拦，未读全文，正文只用摘要内容。"
+      }
+    ],
+    "file": "交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md"
   }
 ]

@@ -14,6 +14,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-08 | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [雪球](https://xueqiu.com/9624362515/420253702) |
 | 2026-12-06 | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [知乎](https://zhuanlan.zhihu.com/p/2112845486407401837) |
 | 2026-12-03 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [雪球](https://xueqiu.com/9624362515/419667150) |
 | 2026-11-28 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [雪球](https://xueqiu.com/9624362515/419053428) |
@@ -50,7 +51,7 @@
 
 ## 引用索引
 
-共 25 个出处，按被引用篇数排序。
+共 27 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -65,6 +66,7 @@
 | Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1) | 摘要（QJE 期刊页）；NBER 工作论文版 w4369（1993年5月）第3–4页，引言；NBER 工作论文版 w4369 第4页 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接1](https://academic.oup.com/qje/article/110/1/73/1859315)<br>[链接2](https://www.nber.org/system/files/working_papers/w4369/w4369.pdf) |
 | Odean (1998), Journal of Finance 53(5) | 引言首段；Table I 及正文；正文 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AreInvestorsReluctant.pdf) |
 | Shefrin & Statman (1985), Journal of Finance 40(3) | 摘要 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://doi.org/10.1111/j.1540-6261.1985.tb05002.x) |
+| Thaler & Johnson (1990), Management Science 36(6):643–660 | 摘要 | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [链接](https://api.crossref.org/works/10.1287/mnsc.36.6.643) |
 | Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2) | 摘要（QJE 期刊页） | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接](https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226) |
 | Tversky & Kahneman (1974), Science 185(4157) | 摘要 | [「等回本就卖」，这个本是谁定的？](./交易心理学/2026-11-16-「等回本就卖」这个本是谁定的.md) | [链接](https://doi.org/10.1126/science.185.4157.1124) |
 | 伯克希尔 2026-12-01 公告（Greg Abel 悼词） | Warren Buffett, The Great American | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/dec0126.pdf) |
@@ -73,6 +75,7 @@
 | 巴菲特 1988 年致股东信 | Marketable Securities 一节，In 1988 we made major purchases of ... Freddie Mac and Coca Cola 一段；Marketable Securities 一节，同段，紧接 our favorite holding period is forever 之后；同段，紧接 We are just the opposite 之后；同段开头 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [链接](https://www.berkshirehathaway.com/letters/1988.html) |
 | 巴菲特 1992 年致股东信 | 开头，谈到对未来十年市场回报的判断时；同段，引文前一句；同段，引文前 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [链接](https://www.berkshirehathaway.com/letters/1992.html) |
 | 巴菲特 1996 年致股东信 | Common Stock Investments 一节靠后，Let me add a few thoughts about your own investments 一段；Common Stock Investments 一节靠后，紧接上一句；Common Stock Investments 一节靠后 | [圈子不必大，但边界得清楚](./价值投资心法/2026-11-13-圈子不必大但边界得清楚.md) | [链接](https://www.berkshirehathaway.com/letters/1996.html) |
+| 巴菲特 2000 年致伯克希尔股东信 | Investments 一节，PDF 第13页（印刷页码14），"The line separating…" 段第2句；同段首句，PDF 第13页（印刷页码14）；同段末句（灰姑娘比喻），PDF 第13页（印刷页码14）；上一段（Now, speculation —…），PDF 第13页（印刷页码14） | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [链接](https://www.berkshirehathaway.com/letters/2000pdf.pdf) |
 | 巴菲特 2000 年致股东信 | 投资部分，In 2000, we sold nearly all of our Freddie Mac and Fannie Mae shares | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | — |
 | 巴菲特 2026 年感恩节信 | 伯克希尔 2026-11-16 公告附信 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/nov1626.pdf) |
 | 霍华德·马克斯备忘录 Getting Lucky (2014) | 第6页，谈随机性 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2014-01-16-getting-lucky.pdf) |
