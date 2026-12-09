@@ -853,5 +853,48 @@
       }
     ],
     "file": "交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md"
+  },
+  {
+    "title": "「太早」和「错了」，当时怎么分得清？",
+    "line": "价值投资心法",
+    "date": "2026-12-09",
+    "time": "19:48",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420447542"
+    },
+    "quotes": [
+      {
+        "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014-04-08)",
+        "locator": "第8页",
+        "original": "Being too far ahead of your time is indistinguishable from being wrong.",
+        "zh": "领先时代太远，和错了，是分不出来的。",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+        "note": "金句库 HM-10。2026-12-09 curl 下载官网 PDF，pdftotext 逐字重核。原文称 one of my three favorite adages。"
+      },
+      {
+        "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014-04-08)",
+        "locator": "第8页，紧接 HM-10",
+        "original": "The fact that something's cheap doesn't mean it's going to appreciate tomorrow; it can languish in the bargain basement.",
+        "zh": "东西便宜，不代表它明天就会涨，它可能在打折区里一躺就是很久。",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+        "note": "2026-12-09 逐字核对；原文弯撇号，录入直撇号。"
+      },
+      {
+        "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014-04-08)",
+        "locator": "第9页，倒数第二段",
+        "original": "In addition to superior skill, successful investing requires the ability to look wrong for a while and survive some mistakes.",
+        "zh": "成功的投资，需要能在一段时间里看起来是错的，也能挺过一些失误。",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+        "note": "2026-12-09 逐字核对；正文截去句首 In addition to superior skill,。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "同上备忘录",
+        "locator": "第9页",
+        "note": "格林斯潘 1996 年 12 月 irrational exuberance、股市又涨三年多、看空的基金经理等到 2000 年、投资人撤资、He wasn't wrong, just early 以及保尔森 2006 年做空按揭证券、他人进得太早被迫平仓，均为转述，2026-12-09 核对。"
+      }
+    ],
+    "file": "价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md"
   }
 ]

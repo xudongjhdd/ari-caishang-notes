@@ -42,6 +42,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-09 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | [雪球](https://xueqiu.com/9624362515/420447542) |
 | 2026-12-02 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [雪球](https://xueqiu.com/9624362515/419524662) |
 | 2026-11-23 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [雪球](https://xueqiu.com/9624362515/418172984) |
 | 2026-11-17 | [「便宜」这件事，巴菲特说他学了好几遍](./价值投资心法/2026-11-17-「便宜」这件事巴菲特说他学了好几遍.md) | [雪球](https://xueqiu.com/9624362515/417257322) |
@@ -51,7 +52,7 @@
 
 ## 引用索引
 
-共 27 个出处，按被引用篇数排序。
+共 29 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -70,6 +71,7 @@
 | Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2) | 摘要（QJE 期刊页） | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接](https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226) |
 | Tversky & Kahneman (1974), Science 185(4157) | 摘要 | [「等回本就卖」，这个本是谁定的？](./交易心理学/2026-11-16-「等回本就卖」这个本是谁定的.md) | [链接](https://doi.org/10.1126/science.185.4157.1124) |
 | 伯克希尔 2026-12-01 公告（Greg Abel 悼词） | Warren Buffett, The Great American | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/dec0126.pdf) |
+| 同上备忘录 | 第9页 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | — |
 | 巴菲特 1977 年致股东信 | Textile Operations 第1段；Insurance Underwriting 第3段末句 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://www.berkshirehathaway.com/letters/1977.html) |
 | 巴菲特 1987 年致股东信 | Marketable Securities - Permanent Holdings；Marketable Securities - Other | [市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接](https://www.berkshirehathaway.com/letters/1987.html) |
 | 巴菲特 1988 年致股东信 | Marketable Securities 一节，In 1988 we made major purchases of ... Freddie Mac and Coca Cola 一段；Marketable Securities 一节，同段，紧接 our favorite holding period is forever 之后；同段，紧接 We are just the opposite 之后；同段开头 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [链接](https://www.berkshirehathaway.com/letters/1988.html) |
@@ -78,6 +80,7 @@
 | 巴菲特 2000 年致伯克希尔股东信 | Investments 一节，PDF 第13页（印刷页码14），"The line separating…" 段第2句；同段首句，PDF 第13页（印刷页码14）；同段末句（灰姑娘比喻），PDF 第13页（印刷页码14）；上一段（Now, speculation —…），PDF 第13页（印刷页码14） | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [链接](https://www.berkshirehathaway.com/letters/2000pdf.pdf) |
 | 巴菲特 2000 年致股东信 | 投资部分，In 2000, we sold nearly all of our Freddie Mac and Fannie Mae shares | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | — |
 | 巴菲特 2026 年感恩节信 | 伯克希尔 2026-11-16 公告附信 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/nov1626.pdf) |
+| 霍华德·马克斯备忘录 Dare to Be Great II (2014-04-08) | 第8页；第8页，紧接 HM-10；第9页，倒数第二段 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf) |
 | 霍华德·马克斯备忘录 Getting Lucky (2014) | 第6页，谈随机性 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2014-01-16-getting-lucky.pdf) |
 | 霍华德·马克斯备忘录 Hindsight First, Please (2005) | 第1页，要点清单首条；第12页；第1页，HM-04 后的三条要点；第2页 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2005-10-17-hindsight-first-please-or-what-where-they-thinking.pdf) |
 | 霍华德·马克斯备忘录 Selling Out (2022) | 第2页；第5页，When Should Investors Sell? 一节；第5页 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/selling-out.pdf) |
