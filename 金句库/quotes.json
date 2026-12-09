@@ -12,7 +12,8 @@
       "连巴菲特也要“再学一遍”的教训"
     ],
     "used_in": [
-      "股东信精读-1977"
+      "股东信精读-1977",
+      "巴菲特纪念"
     ],
     "tags": [
       "顺风逆风",
@@ -141,11 +142,57 @@
       "统计上很便宜，也可能是个错误：1979 年信里巴菲特承认买 Waumbec 纺织厂就是这样",
       "可与 BF-1989-03 对照：后来那句「宁可以合理价格买好公司」，在这里已经有了雏形"
     ],
-    "used_in": [],
+    "used_in": [
+      "股东信精读-1979"
+    ],
     "tags": [
       "困境反转",
       "好生意",
       "便宜"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1979-02",
+    "source": "巴菲特 1979 年致股东信",
+    "locator": "1979 Operating Results 一节第3段末句",
+    "original": "Thus, even a \"stopped clock\" can look like a growth stock if the dividend payout ratio is low.",
+    "zh": "（译文）所以，只要分红比例够低，哪怕是一只「停了的钟」，看起来也能像成长股。",
+    "url": "https://www.berkshirehathaway.com/letters/1979.html",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "每股收益年年涨，可能只是利润留在公司里、本钱变多了，生意本身并没有变好",
+      "看到「增长」，先问一句：是赚钱能力提高了，还是留下来的资本多了"
+    ],
+    "used_in": [
+      "股东信精读-1979"
+    ],
+    "tags": [
+      "每股收益",
+      "留存收益",
+      "成长"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1979-03",
+    "source": "巴菲特 1979 年致股东信",
+    "locator": "Insurance Investments 一节债券部分，mild degree of caution 那一段第2句",
+    "original": "You do not adequately protect yourself by being half awake while others are sleeping.",
+    "zh": "（译文）别人都在睡的时候，你只是半醒着，并不足以保护好自己。",
+    "url": "https://www.berkshirehathaway.com/letters/1979.html",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "看出了问题，和真的动手之间，还隔着一段：巴菲特承认买十五年期债券是错，更大的错是看法清楚以后没有卖掉",
+      "风险提醒往往早就出现过，难的是从「知道」走到「照着做」"
+    ],
+    "used_in": [
+      "股东信精读-1979"
+    ],
+    "tags": [
+      "知行",
+      "风险",
+      "认错"
     ],
     "line": "价值投资心法"
   },
@@ -648,11 +695,57 @@
       "赚得太顺的时候，人不是更清醒，往往是更昏",
       "同页把这种状态比成灰姑娘的舞会：知道再待下去会出事，还是不想离开"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-09-容易赚"
+    ],
     "tags": [
       "赚钱效应",
       "投机",
       "理性"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BF-2000-02",
+    "source": "巴菲特 2000 年致股东信",
+    "locator": "Investments 一节，PDF 第13页（印刷页码14），\"The line separating…\" 段首句",
+    "original": "The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs.",
+    "zh": "（译文）投资和投机之间的那条线，从来就不清晰；当市场上大多数人最近都尝过胜利的滋味时，它会变得更模糊。",
+    "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "没有谁某天决定「我要去投机了」，往往是行情顺的时候，那条线自己慢慢糊掉",
+      "可与上一段投机的定义连读：关注的是资产能产出什么，还是下一个人愿意出多少钱接手"
+    ],
+    "used_in": [
+      "心理-09-容易赚"
+    ],
+    "tags": [
+      "投机",
+      "投资",
+      "赚钱效应"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-2000-03",
+    "source": "巴菲特 2000 年致股东信",
+    "locator": "Investments 一节，PDF 第13页（印刷页码14），灰姑娘比喻一段末句",
+    "original": "They are dancing in a room in which the clocks have no hands.",
+    "zh": "（译文）他们跳舞的那个房间里，钟是没有指针的。",
+    "url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "人人都打算在午夜前几秒离开，可钟没有指针，没人知道午夜是几点",
+      "知道有风险，不等于知道什么时候算晚了"
+    ],
+    "used_in": [
+      "心理-09-容易赚"
+    ],
+    "tags": [
+      "投机",
+      "时机",
+      "赚钱效应"
     ],
     "line": "交易心理学"
   },
@@ -1081,6 +1174,28 @@
     "line": "哲学"
   },
   {
+    "id": "SE-11",
+    "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+    "locator": "第2封信 §3，Gummere 英译，食物、药物、伤口比喻之后",
+    "original": "a plant which is often moved can never grow strong.",
+    "zh": "（译文）一棵常被挪来挪去的植物，永远长不壮。",
+    "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_2",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "持仓换来换去，每一只都没拿够久，也就看不出它本来能长成什么样",
+      "与 SE-09 同封信连读：到处看是横向的分散，常挪窝是时间上的分散"
+    ],
+    "used_in": [
+      "哲学-05-到处看"
+    ],
+    "tags": [
+      "频繁交易",
+      "持有",
+      "专注"
+    ],
+    "line": "哲学"
+  },
+  {
     "id": "MA-01",
     "source": "马可·奥勒留《沉思录》(Meditations)",
     "locator": "第2卷 §14，George Long 英译",
@@ -1220,6 +1335,28 @@
     "tags": [
       "习惯",
       "注意力",
+      "斯多葛"
+    ],
+    "line": "哲学"
+  },
+  {
+    "id": "MA-08",
+    "source": "马可·奥勒留《沉思录》(Meditations)",
+    "locator": "第2卷 §14，George Long 英译，在 MA-01 之前",
+    "original": "For a man cannot lose either the past or the future: for what a man has not, how can any one take this from him?",
+    "zh": "（译文）一个人既不会失去过去，也不会失去未来：因为一个人没有的东西，怎么可能有人从他手里拿走呢？",
+    "url": "https://classics.mit.edu/Antoninus/meditations.2.two.html",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "已经花掉的时间、已经亏掉的钱，都不在手里，也就谈不上再被拿走；能安排的只有接下来",
+      "与 MA-01 同节连读：这一段谈的是人生长短，借到投资上时要说明是引申"
+    ],
+    "used_in": [
+      "哲学-07-沉没成本"
+    ],
+    "tags": [
+      "沉没成本",
+      "当下",
       "斯多葛"
     ],
     "line": "哲学"
@@ -1450,7 +1587,9 @@
       "交易次数和收益的关系：论文里交易最多的那组跑输市场",
       "手续费只是看得见的成本，看不见的是选错时机"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-08-交易太勤"
+    ],
     "tags": [
       "频繁交易",
       "过度自信"
@@ -1469,7 +1608,9 @@
       "「我比市场聪明」的感觉，是怎么变成交易次数的",
       "论文开头引了格雷厄姆：投资者最大的敌人可能是自己"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-08-交易太勤"
+    ],
     "tags": [
       "过度自信",
       "频繁交易"
@@ -1488,7 +1629,9 @@
       "看账户越勤，越容易看到亏损，越拿不住",
       "长期目标 + 短期评估 = 「短视的损失厌恶」"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-07-看账户"
+    ],
     "tags": [
       "短视损失厌恶",
       "看盘频率"
@@ -1634,6 +1777,50 @@
       "锚定",
       "启发式",
       "判断偏差"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-11",
+    "source": "Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2)",
+    "locator": "摘要（QJE 期刊页）末句",
+    "original": "The investors who got the most frequent feedback (and thus the most information) took the least risk and earned the least money.",
+    "zh": "（译文）获得反馈最频繁（因而信息也最多）的那组投资者，承担的风险最小，赚到的钱也最少。",
+    "url": "https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "信息更多不一定更好：看得越勤，看到的亏损次数越多，反而更不敢承担风险",
+      "可与 BEH-03 短视的损失厌恶连读：1995 年那篇是模型，这一篇是实验检验"
+    ],
+    "used_in": [
+      "心理-07-看账户"
+    ],
+    "tags": [
+      "看盘频率",
+      "短视损失厌恶",
+      "反馈"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-12",
+    "source": "Thaler & Johnson (1990), Management Science 36(6)",
+    "locator": "摘要（INFORMS 期刊页）",
+    "original": "We also present data from real money experiments supporting a \"house money effect\" (increased risk seeking in the presence of a prior gain)",
+    "zh": "（译文）我们还给出了真钱实验的数据，支持一种「赌场的钱效应」（之前赢过一笔之后，更愿意冒风险）。",
+    "url": "https://pubsonline.informs.org/doi/10.1287/mnsc.36.6.643",
+    "verified_on": "2026-12-09",
+    "angles": [
+      "赚来的钱好像不算自己的钱，于是敢拿去冒更大的风险",
+      "同句后半还有 break-even effects：之前亏了的时候，能回本的选择格外吸引人，可与心理-03「回本」对照"
+    ],
+    "used_in": [
+      "心理-09-容易赚"
+    ],
+    "tags": [
+      "赌场的钱效应",
+      "先前盈亏",
+      "风险偏好"
     ],
     "line": "交易心理学"
   }

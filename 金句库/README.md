@@ -11,23 +11,23 @@
 - 网上流传很广但在一手来源里找不到原句的，不收，列在文末「未收录」里。
 - 机器可读版本：[quotes.json](./quotes.json)。
 
-现有 78 条，最近核对 2026-12-02。
+现有 86 条，最近核对 2026-12-09。
 
 ## 按出处
 
 | 出处 | 条数 |
 |---|---|
-| [巴菲特致股东信](./巴菲特股东信.md) | 33 |
+| [巴菲特致股东信](./巴菲特股东信.md) | 37 |
 | [格雷厄姆](./格雷厄姆.md) | 1 |
 | [爱比克泰德《手册》](./爱比克泰德-手册.md) | 7 |
-| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 10 |
-| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 7 |
+| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 11 |
+| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 8 |
 | [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 10 |
-| [行为金融论文](./行为金融论文.md) | 10 |
+| [行为金融论文](./行为金融论文.md) | 12 |
 
 ## 按主题线
 
-### 交易心理学（26）
+### 交易心理学（29）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -38,6 +38,7 @@
 | [BF-1992-01](./巴菲特股东信.md#bf-1992-01) | We've long felt that the only value of stock forecasters is … | 巴菲特 1992 年致股东信，开头，谈到对未来十年市场回报的判断时 |
 | [BF-1994-01](./巴菲特股东信.md#bf-1994-01) | We will continue to ignore political and economic … | 巴菲特 1994 年致股东信，开篇部分（Ted Williams「happy zone」一段之后） |
 | [BF-2000-01](./巴菲特股东信.md#bf-2000-01) | Nothing sedates rationality like large doses of effortless … | 巴菲特 2000 年致股东信，Investments 一节，第13页，谈投资与投机的界线 |
+| [BF-2000-03](./巴菲特股东信.md#bf-2000-03) | They are dancing in a room in which the clocks have no … | 巴菲特 2000 年致股东信，Investments 一节，PDF 第13页（印刷页码14），灰姑娘比喻一段末句 |
 | [BF-2004-01](./巴菲特股东信.md#bf-2004-01) | Investors should remember that excitement and expenses are … | 巴菲特 2004 年致股东信，开篇部分（Sector Results 之前），谈个人投资者为何跑输 |
 | [HM-03](./霍华德·马克斯-备忘录.md#hm-03) | Non-consensus ideas have to be lonely. | 霍华德·马克斯备忘录 Dare to Be Great (2006)，谈非共识 |
 | [HM-04](./霍华德·马克斯-备忘录.md#hm-04) | Investors mustn't dwell excessively on recent experience. | 霍华德·马克斯备忘录 Hindsight First, Please (2005)，正文要点 |
@@ -57,8 +58,10 @@
 | [BEH-08](./行为金融论文.md#beh-08) | a stock that is up in value is more than 50 percent more … | Odean (1998), Journal of Finance 53(5)，Table I 及正文 |
 | [BEH-09](./行为金融论文.md#beh-09) | For winners that are sold, the average excess return over … | Odean (1998), Journal of Finance 53(5)，正文 |
 | [BEH-10](./行为金融论文.md#beh-10) | adjustment from an anchor, which is usually employed in … | Tversky & Kahneman (1974), Science 185(4157)，摘要（PubMed 记录），第三种启发式「调整与锚定」 |
+| [BEH-11](./行为金融论文.md#beh-11) | The investors who got the most frequent feedback (and thus … | Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2)，摘要（QJE 期刊页）末句 |
+| [BEH-12](./行为金融论文.md#beh-12) | We also present data from real money experiments supporting … | Thaler & Johnson (1990), Management Science 36(6)，摘要（INFORMS 期刊页） |
 
-### 哲学（24）
+### 哲学（26）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -79,6 +82,7 @@
 | [SE-08](./塞涅卡.md#se-08) | If you would not have a man flinch when the crisis comes, … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第18封信 §6，Gummere 英译，紧接 SE-07 之后 |
 | [SE-09](./塞涅卡.md#se-09) | Everywhere means nowhere. When a person spends all his time … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第2封信 §2，Gummere 英译 |
 | [SE-10](./塞涅卡.md#se-10) | I never bring back home the same character that I took … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第7封信 §1，Gummere 英译 |
+| [SE-11](./塞涅卡.md#se-11) | a plant which is often moved can never grow strong. | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第2封信 §3，Gummere 英译，食物、药物、伤口比喻之后 |
 | [MA-01](./马可·奥勒留.md#ma-01) | For the present is the only thing of which a man can be … | 马可·奥勒留《沉思录》(Meditations)，第2卷 §14，George Long 英译 |
 | [MA-02](./马可·奥勒留.md#ma-02) | Take away thy opinion, and then there is taken away the … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §7，George Long 英译 |
 | [MA-03](./马可·奥勒留.md#ma-03) | If thou art pained by any external thing, it is not this … | 马可·奥勒留《沉思录》(Meditations)，第8卷 §47，George Long 英译 |
@@ -86,8 +90,9 @@
 | [MA-05](./马可·奥勒留.md#ma-05) | Be like the promontory against which the waves continually … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49，George Long 英译 |
 | [MA-06](./马可·奥勒留.md#ma-06) | Remember too on every occasion which leads thee to vexation … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49 末，George Long 英译 |
 | [MA-07](./马可·奥勒留.md#ma-07) | Such as are thy habitual thoughts, such also will be the … | 马可·奥勒留《沉思录》(Meditations)，第5卷 §16，George Long 英译 |
+| [MA-08](./马可·奥勒留.md#ma-08) | For a man cannot lose either the past or the future: for … | 马可·奥勒留《沉思录》(Meditations)，第2卷 §14，George Long 英译，在 MA-01 之前 |
 
-### 价值投资心法（28）
+### 价值投资心法（31）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -98,6 +103,8 @@
 | [BF-1978-03](./巴菲特股东信.md#bf-1978-03) | The textile industry illustrates in textbook style how … | 巴菲特 1978 年致股东信，Textiles 一节第2段 |
 | [BF-1978-04](./巴菲特股东信.md#bf-1978-04) | We paid less than 100 cents on the dollar for the best … | 巴菲特 1978 年致股东信，Insurance Investments 一节，持仓表后讨论SAFECO的第2段 |
 | [BF-1979-01](./巴菲特股东信.md#bf-1979-01) | Both our operating and investment experience cause us to … | 巴菲特 1979 年致股东信，Textiles and Retailing 一节，谈 Waumbec 收购之后 |
+| [BF-1979-02](./巴菲特股东信.md#bf-1979-02) | Thus, even a "stopped clock" can look like a growth stock … | 巴菲特 1979 年致股东信，1979 Operating Results 一节第3段末句 |
+| [BF-1979-03](./巴菲特股东信.md#bf-1979-03) | You do not adequately protect yourself by being half awake … | 巴菲特 1979 年致股东信，Insurance Investments 一节债券部分，mild degree of caution 那一段第2句 |
 | [BF-1987-01](./巴菲特股东信.md#bf-1987-01) | Without fail, Mr. Market appears daily and names a price at … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-02](./巴菲特股东信.md#bf-1987-02) | He doesn't mind being ignored. If his quotation is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-03](./巴菲特股东信.md#bf-1987-03) | Mr. Market is there to serve you, not to guide you. It is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
@@ -115,6 +122,7 @@
 | [BF-1996-02](./巴菲特股东信.md#bf-1996-02) | You only have to be able to evaluate companies within your … | 巴菲特 1996 年致股东信，Common Stock Investments |
 | [BF-1996-03](./巴菲特股东信.md#bf-1996-03) | Your goal as an investor should simply be to purchase, at a … | 巴菲特 1996 年致股东信，Common Stock Investments |
 | [BF-1996-05](./巴菲特股东信.md#bf-1996-05) | Note that word "selected": You don't have to be an expert … | 巴菲特 1996 年致股东信，Common Stock Investments 一节靠后，紧接「evaluate selected businesses」一句之后 |
+| [BF-2000-02](./巴菲特股东信.md#bf-2000-02) | The line separating investment and speculation, which is … | 巴菲特 2000 年致股东信，Investments 一节，PDF 第13页（印刷页码14），"The line separating…" 段首句 |
 | [BF-2008-01](./巴菲特股东信.md#bf-2008-01) | Long ago, Ben Graham taught me that "Price is what you pay; … | 巴菲特 2008 年致股东信，开篇部分（Yardsticks 之前） |
 | [GR-01](./格雷厄姆.md#gr-01) | Confronted with a like challenge to distill the secret of … | 格雷厄姆《聪明的投资者》，第20章开头 |
 | [HM-01](./霍华德·马克斯-备忘录.md#hm-01) | All of investing consists of dealing with the future, as … | 霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001)，开头部分 |
