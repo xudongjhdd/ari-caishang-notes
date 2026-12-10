@@ -29,6 +29,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-10 | [盼涨盼得越狠，为什么怕跌也怕得越凶？](./哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md) | [雪球](https://xueqiu.com/9624362515/420559407) |
 | 2026-12-07 | [研究了三个月的公司，为什么反而更难承认看错？](./哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md) | [雪球](https://xueqiu.com/9624362515/420156435) |
 | 2026-11-30 | [「我被套了」，这句话是不是也在套人？](./哲学/2026-11-30-「我被套了」这句话是不是也在套人.md) | [雪球](https://xueqiu.com/9624362515/419233961) |
 | 2026-11-25 | [自选股里全是熟人，没有一个朋友](./哲学/2026-11-25-自选股里全是熟人没有一个朋友.md) | [雪球](https://xueqiu.com/9624362515/418510900) |
@@ -52,7 +53,7 @@
 
 ## 引用索引
 
-共 29 个出处，按被引用篇数排序。
+共 31 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -71,7 +72,9 @@
 | Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2) | 摘要（QJE 期刊页） | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接](https://academic.oup.com/qje/article-lookup/doi/10.1162/003355397555226) |
 | Tversky & Kahneman (1974), Science 185(4157) | 摘要 | [「等回本就卖」，这个本是谁定的？](./交易心理学/2026-11-16-「等回本就卖」这个本是谁定的.md) | [链接](https://doi.org/10.1126/science.185.4157.1124) |
 | 伯克希尔 2026-12-01 公告（Greg Abel 悼词） | Warren Buffett, The Great American | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/dec0126.pdf) |
+| 同上 | 第5封信 §7；第5封信 §8 | [盼涨盼得越狠，为什么怕跌也怕得越凶？](./哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md) | [链接](https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5) |
 | 同上备忘录 | 第9页 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | — |
+| 塞涅卡《致卢基里乌斯书信》Gummere 英译 | 第5封信 §7 | [盼涨盼得越狠，为什么怕跌也怕得越凶？](./哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md) | [链接](https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5) |
 | 巴菲特 1977 年致股东信 | Textile Operations 第1段；Insurance Underwriting 第3段末句 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://www.berkshirehathaway.com/letters/1977.html) |
 | 巴菲特 1987 年致股东信 | Marketable Securities - Permanent Holdings；Marketable Securities - Other | [市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接](https://www.berkshirehathaway.com/letters/1987.html) |
 | 巴菲特 1988 年致股东信 | Marketable Securities 一节，In 1988 we made major purchases of ... Freddie Mac and Coca Cola 一段；Marketable Securities 一节，同段，紧接 our favorite holding period is forever 之后；同段，紧接 We are just the opposite 之后；同段开头 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [链接](https://www.berkshirehathaway.com/letters/1988.html) |

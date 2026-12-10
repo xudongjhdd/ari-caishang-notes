@@ -896,5 +896,41 @@
       }
     ],
     "file": "价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md"
+  },
+  {
+    "title": "盼涨盼得越狠，为什么怕跌也怕得越凶？",
+    "line": "哲学",
+    "date": "2026-12-10",
+    "time": "14:38",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420559407"
+    },
+    "quotes": [
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》Gummere 英译",
+        "locator": "第5封信 §7",
+        "original": "“Cease to hope,” he says, “and you will cease to fear.”",
+        "zh": "不再期望，你就不再恐惧。",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5",
+        "note": "金句库 SE-03；塞涅卡转引赫卡同，正文已说明。2026-12-10 逐字核对。"
+      },
+      {
+        "source": "同上",
+        "locator": "第5封信 §7",
+        "original": "Just as the same chain fastens the prisoner and the soldier who guards him, so hope and fear, dissimilar as they are, keep step together; fear follows hope.",
+        "zh": "正文转述链子比喻",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5",
+        "note": "转述，2026-12-10 核对。"
+      },
+      {
+        "source": "同上",
+        "locator": "第5封信 §8",
+        "original": "each alike belongs to a mind that is in suspense, a mind that is fretted by looking forward to the future. But the chief cause of both these ills is that we do not adapt ourselves to the present, but send our thoughts a long way ahead. And so foresight, the noblest blessing of the human race, becomes perverted.",
+        "zh": "正文转述",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5",
+        "note": "转述，2026-12-10 核对。"
+      }
+    ],
+    "file": "哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md"
   }
 ]
