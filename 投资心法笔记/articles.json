@@ -932,5 +932,25 @@
       }
     ],
     "file": "哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md"
+  },
+  {
+    "title": "「我早就知道会跌」，那当时为什么没卖？",
+    "line": "交易心理学",
+    "date": "2026-12-11",
+    "time": "17:44",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420741807"
+    },
+    "quotes": [
+      {
+        "source": "Fischhoff (1975), Journal of Experimental Psychology: Human Perception and Performance 1(3):288–299",
+        "locator": "摘要（经 BMJ Quality and Safety in Health Care 2003;12(4):304–311 Classic Paper 重印，PMC1743746 / PMID 12897366）",
+        "original": "receipt of such outcome knowledge was found to increase the postdicted likelihood of reported events and change the perceived relevance of event descriptive data, regardless of the likelihood of the outcome and the truth of the report. Judges were, however, largely unaware of the effect that outcome knowledge had on their perceptions. As a result, they overestimated what they would have known without outcome knowledge (Experiment 2), as well as what others (Experiment 3) actually did know without outcome knowledge. It is argued that this lack of awareness can seriously restrict one's ability to judge or learn from the past.",
+        "zh": "正文转述：知道结局的人会把那个结局估得更有可能，对哪些细节重要的看法也变了，结局不真也一样；他们基本没察觉，于是高估自己本来能看出多少、高估别人本该看出多少；作者认为这种没察觉会妨碍从过去学东西。",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1743746/",
+        "note": "2026-12-11 NCBI efetch（PMC XML + PubMed）逐字核对摘要，两处一致；原刊卷期页据 Crossref DOI 10.1037/0096-1523.1.3.288。全文 PDF 未能下载，正文只用摘要内容，无引号直接引文。"
+      }
+    ],
+    "file": "交易心理学/2026-12-11-「我早就知道会跌」那当时为什么没卖.md"
   }
 ]

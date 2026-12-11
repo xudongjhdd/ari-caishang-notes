@@ -14,6 +14,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-11 | [「我早就知道会跌」，那当时为什么没卖？](./交易心理学/2026-12-11-「我早就知道会跌」那当时为什么没卖.md) | [雪球](https://xueqiu.com/9624362515/420741807) |
 | 2026-12-08 | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [雪球](https://xueqiu.com/9624362515/420253702) |
 | 2026-12-06 | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [知乎](https://zhuanlan.zhihu.com/p/2112845486407401837) |
 | 2026-12-03 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [雪球](https://xueqiu.com/9624362515/419667150) |
@@ -53,7 +54,7 @@
 
 ## 引用索引
 
-共 31 个出处，按被引用篇数排序。
+共 32 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -66,6 +67,7 @@
 | Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes 35 | 摘要（第124页）；第125页引言；实验2（剧院）方法与结果 | [研究了三个月的公司，为什么反而更难承认看错？](./哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md) | [链接](https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf) |
 | Barber & Odean (2000), Journal of Finance 55(2) | 摘要（Wiley/RePEc 页面；期刊 PDF 作者主页版第773页）；第774页，引言；结论部分（作者主页 PDF 第28页，约期刊第800页） | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [链接1](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)<br>[链接2](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf) |
 | Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1) | 摘要（QJE 期刊页）；NBER 工作论文版 w4369（1993年5月）第3–4页，引言；NBER 工作论文版 w4369 第4页 | [账户看得越勤，为什么越拿不住？](./交易心理学/2026-12-03-账户看得越勤为什么越拿不住.md) | [链接1](https://academic.oup.com/qje/article/110/1/73/1859315)<br>[链接2](https://www.nber.org/system/files/working_papers/w4369/w4369.pdf) |
+| Fischhoff (1975), Journal of Experimental Psychology: Human Perception and Performance 1(3):288–299 | 摘要（经 BMJ Quality and Safety in Health Care 2003;12(4):304–311 Classic Paper 重印，PMC1743746 / PMID 12897366） | [「我早就知道会跌」，那当时为什么没卖？](./交易心理学/2026-12-11-「我早就知道会跌」那当时为什么没卖.md) | [链接](https://pmc.ncbi.nlm.nih.gov/articles/PMC1743746/) |
 | Odean (1998), Journal of Finance 53(5) | 引言首段；Table I 及正文；正文 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://faculty.haas.berkeley.edu/odean/Papers%20current%20versions/AreInvestorsReluctant.pdf) |
 | Shefrin & Statman (1985), Journal of Finance 40(3) | 摘要 | [为什么赚了的总想卖，亏了的却舍不得卖？](./交易心理学/2026-11-09-为什么赚了的总想卖亏了的却舍不得卖.md) | [链接](https://doi.org/10.1111/j.1540-6261.1985.tb05002.x) |
 | Thaler & Johnson (1990), Management Science 36(6):643–660 | 摘要 | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [链接](https://api.crossref.org/works/10.1287/mnsc.36.6.643) |
