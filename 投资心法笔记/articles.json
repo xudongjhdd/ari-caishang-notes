@@ -952,5 +952,47 @@
       }
     ],
     "file": "交易心理学/2026-12-11-「我早就知道会跌」那当时为什么没卖.md"
+  },
+  {
+    "title": "什么都没做，为什么反而更累？",
+    "line": "价值投资心法",
+    "date": "2026-12-13",
+    "time": "13:49",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/420846629"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 1996 年致股东信",
+        "locator": "Common Stock Investments 一节，持仓表之后第一段（Our portfolio shows little change: 之后）",
+        "original": "We continue to make more money when snoring than when active. Inactivity strikes us as intelligent behavior.",
+        "zh": "我们打呼噜的时候比忙活的时候赚得多，按兵不动在我们看来是聪明的做法。",
+        "url": "https://www.berkshirehathaway.com/letters/1996.html",
+        "note": "后一句即金句库 BF-1996-01；前一句为同段紧邻句。2026-12-13 curl 官网原信逐字核对，正文所引与原文一致。"
+      },
+      {
+        "source": "巴菲特 1990 年致股东信",
+        "locator": "Marketable Securities 一节，持仓表之后第一句",
+        "original": "Lethargy bordering on sloth remains the cornerstone of our investment style",
+        "zh": "近乎懒散的迟缓，仍是我们投资风格的基石。",
+        "url": "https://www.berkshirehathaway.com/letters/1990.html",
+        "note": "金句库 BF-1990-01。原句后接冒号及 This year we neither bought nor sold a share of five of our six major holdings.；2026-12-13 curl 官网原信逐字核对。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 1996 年致股东信",
+        "locator": "同段，紧接 Inactivity strikes us as intelligent behavior. 之后",
+        "original": "Neither we nor most business managers would dream of feverishly trading highly-profitable subsidiaries because a small move in the Federal Reserve's discount rate was predicted or because some Wall Street pundit had reversed his views on the market. Why, then, should we behave differently with our minority positions in wonderful businesses?",
+        "note": "正文中文转述（未加引号）；discount rate 简化为「美联储利率」。"
+      },
+      {
+        "source": "巴菲特 1990 年致股东信",
+        "locator": "Marketable Securities 一节，紧接 Lethargy 一句",
+        "original": "This year we neither bought nor sold a share of five of our six major holdings. The exception was Wells Fargo ... in which we increased our ownership to just under 10% ... The banking business is no favorite of ours. ... Our purchases of Wells Fargo in 1990 were helped by a chaotic market in bank stocks.",
+        "note": "正文转述为「六个主要持仓里有五个一股没买一股没卖，剩下一家银行趁银行股混乱加了仓，信里花很长篇幅解释银行业他本不喜欢、这家为何例外」。正文未点名富国银行。"
+      }
+    ],
+    "file": "价值投资心法/2026-12-13-什么都没做为什么反而更累.md"
   }
 ]
