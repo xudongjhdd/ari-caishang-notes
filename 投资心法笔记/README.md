@@ -44,6 +44,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-14 | [跌的是价格，还是当初买它的理由？](./价值投资心法/2026-12-14-跌的是价格还是当初买它的理由.md) | [雪球](https://xueqiu.com/9624362515/420935437) |
 | 2026-12-13 | [什么都没做，为什么反而更累？](./价值投资心法/2026-12-13-什么都没做为什么反而更累.md) | [雪球](https://xueqiu.com/9624362515/420846629) |
 | 2026-12-09 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | [雪球](https://xueqiu.com/9624362515/420447542) |
 | 2026-12-02 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [雪球](https://xueqiu.com/9624362515/419524662) |
@@ -55,7 +56,7 @@
 
 ## 引用索引
 
-共 33 个出处，按被引用篇数排序。
+共 34 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -65,6 +66,7 @@
 | 巴菲特 1996 年致股东信 | Common Stock Investments 一节靠后，Let me add a few thoughts about your own investments 一段；Common Stock Investments 一节靠后，紧接上一句；Common Stock Investments 一节靠后；Common Stock Investments 一节，持仓表之后第一段（Our portfolio shows little change: 之后）；同段，紧接 Inactivity strikes us as intelligent behavior. 之后 | [圈子不必大，但边界得清楚](./价值投资心法/2026-11-13-圈子不必大但边界得清楚.md)<br>[什么都没做，为什么反而更累？](./价值投资心法/2026-12-13-什么都没做为什么反而更累.md) | [链接](https://www.berkshirehathaway.com/letters/1996.html) |
 | 格雷厄姆《聪明的投资者》 | 第20章开头；第20章；第8章 The Investor and Market Fluctuations | [给生活留点余量，和买股票留安全边际是一回事](../思考/2026-11-05-给生活留点余量和买股票留安全边际是一回事/)<br>[市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接1](https://www.oreilly.com/library/view/the-intelligent-investor/9780061745171/text/9780061745171_Chapter_20.xhtml)<br>[链接2](https://futureblind.com/p/book-notes-benjamin-graham) |
 | 爱比克泰德《手册》(Enchiridion) | 第1章，Elizabeth Carter 英译；第5章，Elizabeth Carter 英译；第11章，Elizabeth Carter 英译 | [股价不归我管，那什么归我管？](./哲学/2026-11-10-股价不归我管那什么归我管.md)<br>[赚过又吐回去，到底亏了什么？](./哲学/2026-11-15-赚过又吐回去到底亏了什么.md) | [链接](https://classics.mit.edu/Epictetus/epicench.html) |
+| 霍华德·马克斯备忘录 Selling Out (2022) | 第2页；第5页，When Should Investors Sell? 一节；第5页 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md)<br>[跌的是价格，还是当初买它的理由？](./价值投资心法/2026-12-14-跌的是价格还是当初买它的理由.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/selling-out.pdf) |
 | 马可·奥勒留《沉思录》(Meditations) | 第4卷 §7，George Long 英译；第4卷 §49 末，George Long 英译；第2卷 §14，George Long 英译 | [「我被套了」，这句话是不是也在套人？](./哲学/2026-11-30-「我被套了」这句话是不是也在套人.md)<br>[研究了三个月的公司，为什么反而更难承认看错？](./哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md) | [链接1](https://classics.mit.edu/Antoninus/meditations.4.four.html)<br>[链接2](https://classics.mit.edu/Antoninus/meditations.2.two.html) |
 | Arkes & Blumer (1985), Organizational Behavior and Human Decision Processes 35 | 摘要（第124页）；第125页引言；实验2（剧院）方法与结果 | [研究了三个月的公司，为什么反而更难承认看错？](./哲学/2026-12-07-研究了三个月的公司为什么反而更难承认看错.md) | [链接](https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf) |
 | Barber & Odean (2000), Journal of Finance 55(2) | 摘要（Wiley/RePEc 页面；期刊 PDF 作者主页版第773页）；第774页，引言；结论部分（作者主页 PDF 第28页，约期刊第800页） | [交易越勤，是看得更准，还是只是更自信？](./交易心理学/2026-12-06-交易越勤是看得更准还是只是更自信.md) | [链接1](https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html)<br>[链接2](https://faculty.haas.berkeley.edu/odean/papers%20current%20versions/individual_investor_performance_final.pdf) |
@@ -86,11 +88,11 @@
 | 巴菲特 1992 年致股东信 | 开头，谈到对未来十年市场回报的判断时；同段，引文前一句；同段，引文前 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [链接](https://www.berkshirehathaway.com/letters/1992.html) |
 | 巴菲特 2000 年致伯克希尔股东信 | Investments 一节，PDF 第13页（印刷页码14），"The line separating…" 段第2句；同段首句，PDF 第13页（印刷页码14）；同段末句（灰姑娘比喻），PDF 第13页（印刷页码14）；上一段（Now, speculation —…），PDF 第13页（印刷页码14） | [钱来得太容易的那阵子，判断是从哪儿松的？](./交易心理学/2026-12-08-钱来得太容易的那阵子判断是从哪儿松的.md) | [链接](https://www.berkshirehathaway.com/letters/2000pdf.pdf) |
 | 巴菲特 2000 年致股东信 | 投资部分，In 2000, we sold nearly all of our Freddie Mac and Fannie Mae shares | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | — |
+| 巴菲特 2013 年致股东信 | Some Thoughts About Investing 一节，要点列表第4条（With my two small investments 起），PDF 第17页/印刷页 18；Some Thoughts About Investing 一节，农场一段，PDF 第16页/印刷页 17；同节，PDF 第17页/印刷页 18 | [跌的是价格，还是当初买它的理由？](./价值投资心法/2026-12-14-跌的是价格还是当初买它的理由.md) | [链接](https://www.berkshirehathaway.com/letters/2013ltr.pdf) |
 | 巴菲特 2026 年感恩节信 | 伯克希尔 2026-11-16 公告附信 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://berkshirehathaway.com/news/nov1626.pdf) |
 | 霍华德·马克斯备忘录 Dare to Be Great II (2014-04-08) | 第8页；第8页，紧接 HM-10；第9页，倒数第二段 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf) |
 | 霍华德·马克斯备忘录 Getting Lucky (2014) | 第6页，谈随机性 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2014-01-16-getting-lucky.pdf) |
 | 霍华德·马克斯备忘录 Hindsight First, Please (2005) | 第1页，要点清单首条；第12页；第1页，HM-04 后的三条要点；第2页 | [最近的行情，为什么总被当成未来？](./交易心理学/2026-11-12-最近的行情为什么总被当成未来.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2005-10-17-hindsight-first-please-or-what-where-they-thinking.pdf) |
-| 霍华德·马克斯备忘录 Selling Out (2022) | 第2页；第5页，When Should Investors Sell? 一节；第5页 | [卖的理由，该朝前看](./交易心理学/2026-11-26-卖的理由该朝前看.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/selling-out.pdf) |
 | 霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001) | 第1页，开头部分 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [链接](https://www.oaktreecapital.com/docs/default-source/memos/2001-11-20-you-cant-predict-you-can-prepare.pdf) |
 
 ## 说明
