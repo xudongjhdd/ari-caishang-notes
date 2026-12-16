@@ -1036,5 +1036,58 @@
       }
     ],
     "file": "价值投资心法/2026-12-14-跌的是价格还是当初买它的理由.md"
+  },
+  {
+    "title": "看出了问题，为什么还是没动手？",
+    "line": "价值投资心法",
+    "date": "2026-12-16",
+    "time": "09:00",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421166712"
+    },
+    "quotes": [
+      {
+        "id": "BF-1979-03",
+        "source": "巴菲特 1979 年致股东信",
+        "locator": "Insurance Investments 一节债券部分",
+        "original": "You do not adequately protect yourself by being half awake while others are sleeping.",
+        "zh": "别人都在睡的时候，你只是半醒着，并不足以保护好自己。",
+        "url": "https://www.berkshirehathaway.com/letters/1979.html",
+        "note": "2026-12-16 curl 官网原信逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "However, the mild degree of caution that we exercised was an improper response to the world unfolding about us.",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "It was a mistake to buy fifteen-year bonds, and yet we did; we made an even more serious mistake in not selling them (at losses, if necessary) when our present views began to crystallize.",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "(Naturally, those views are much clearer and definite in retrospect; it would be fair for you to ask why we weren't writing about this subject last year.)",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "we should have realized the futility of trying to be very clever (via sinking funds and other special type issues) in an area where the tide was running heavily against us.",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "our mistakes should be viewed less charitably than the mistakes of those who went about their business unmindful of the developing problems.",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1979 年致股东信",
+        "original": "And, of course, there is the possibility that our present analysis is much too negative.",
+        "note": "转述"
+      }
+    ],
+    "file": "价值投资心法/2026-12-16-看出了问题为什么还是没动手.md"
   }
 ]

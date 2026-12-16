@@ -44,6 +44,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-16 | [看出了问题，为什么还是没动手？](./价值投资心法/2026-12-16-看出了问题为什么还是没动手.md) | [雪球](https://xueqiu.com/9624362515/421166712) |
 | 2026-12-14 | [跌的是价格，还是当初买它的理由？](./价值投资心法/2026-12-14-跌的是价格还是当初买它的理由.md) | [雪球](https://xueqiu.com/9624362515/420935437) |
 | 2026-12-13 | [什么都没做，为什么反而更累？](./价值投资心法/2026-12-13-什么都没做为什么反而更累.md) | [雪球](https://xueqiu.com/9624362515/420846629) |
 | 2026-12-09 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | [雪球](https://xueqiu.com/9624362515/420447542) |
@@ -56,7 +57,7 @@
 
 ## 引用索引
 
-共 34 个出处，按被引用篇数排序。
+共 35 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -82,6 +83,7 @@
 | 同上备忘录 | 第9页 | [「太早」和「错了」，当时怎么分得清？](./价值投资心法/2026-12-09-「太早」和「错了」当时怎么分得清.md) | — |
 | 塞涅卡《致卢基里乌斯书信》Gummere 英译 | 第5封信 §7 | [盼涨盼得越狠，为什么怕跌也怕得越凶？](./哲学/2026-12-10-盼涨盼得越狠为什么怕跌也怕得越凶.md) | [链接](https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_5) |
 | 巴菲特 1977 年致股东信 | Textile Operations 第1段；Insurance Underwriting 第3段末句 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://www.berkshirehathaway.com/letters/1977.html) |
+| 巴菲特 1979 年致股东信 | Insurance Investments 一节债券部分 | [看出了问题，为什么还是没动手？](./价值投资心法/2026-12-16-看出了问题为什么还是没动手.md) | [链接](https://www.berkshirehathaway.com/letters/1979.html) |
 | 巴菲特 1987 年致股东信 | Marketable Securities - Permanent Holdings；Marketable Securities - Other | [市场先生每天报价，你得接吗？](./价值投资心法/2026-11-11-市场先生每天报价你得接吗.md) | [链接](https://www.berkshirehathaway.com/letters/1987.html) |
 | 巴菲特 1988 年致股东信 | Marketable Securities 一节，In 1988 we made major purchases of ... Freddie Mac and Coca Cola 一段；Marketable Securities 一节，同段，紧接 our favorite holding period is forever 之后；同段，紧接 We are just the opposite 之后；同段开头 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [链接](https://www.berkshirehathaway.com/letters/1988.html) |
 | 巴菲特 1990 年致股东信 | Marketable Securities 一节，持仓表之后第一句；Marketable Securities 一节，紧接 Lethargy 一句 | [什么都没做，为什么反而更累？](./价值投资心法/2026-12-13-什么都没做为什么反而更累.md) | [链接](https://www.berkshirehathaway.com/letters/1990.html) |
