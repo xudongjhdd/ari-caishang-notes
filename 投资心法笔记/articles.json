@@ -1144,5 +1144,44 @@
       }
     ],
     "file": "哲学/2026-12-16-花掉的时间为什么很少被记进账里.md"
+  },
+  {
+    "title": "看法和多数人不一样的时候，难熬的是什么？",
+    "line": "交易心理学",
+    "date": "2026-12-16",
+    "time": "16:54",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421253017"
+    },
+    "quotes": [
+      {
+        "id": "HM-03",
+        "source": "霍华德·马克斯备忘录 Dare to Be Great (2006)",
+        "locator": "谈非共识一段",
+        "original": "Non-consensus ideas have to be lonely.",
+        "zh": "非共识的想法，注定是孤独的。",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2006-09-07-dare-to-be-great.pdf",
+        "note": "2026-12-16 curl 官网 PDF 逐字核对一致。"
+      },
+      {
+        "id": "EP-05",
+        "source": "爱比克泰德《手册》(Enchiridion)",
+        "locator": "第13章，Carter 英译",
+        "original": "If you want to improve, be content to be thought foolish and stupid with regard to external things.",
+        "zh": "想要进步，就得甘心在身外之物上被人当成傻子、蠢货。",
+        "url": "https://classics.mit.edu/Epictetus/epicench.html",
+        "note": "2026-12-16 curl 逐字核对一致；下一句 Don't wish to be thought to know anything 为转述。"
+      },
+      {
+        "id": "MA-04",
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第12卷 §4，George Long 英译",
+        "original": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+        "zh": "每个人爱自己胜过爱别人，可又把自己对自己的看法，看得比别人对自己的看法还轻。",
+        "url": "https://classics.mit.edu/Antoninus/meditations.12.twelve.html",
+        "note": "2026-12-16 curl 逐字核对一致。"
+      }
+    ],
+    "file": "交易心理学/2026-12-16-看法和多数人不一样的时候难熬的是什么.md"
   }
 ]
