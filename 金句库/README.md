@@ -11,23 +11,23 @@
 - 网上流传很广但在一手来源里找不到原句的，不收，列在文末「未收录」里。
 - 机器可读版本：[quotes.json](./quotes.json)。
 
-现有 86 条，最近核对 2026-12-09。
+现有 94 条，最近核对 2026-12-16。
 
 ## 按出处
 
 | 出处 | 条数 |
 |---|---|
-| [巴菲特致股东信](./巴菲特股东信.md) | 37 |
+| [巴菲特致股东信](./巴菲特股东信.md) | 40 |
 | [格雷厄姆](./格雷厄姆.md) | 1 |
 | [爱比克泰德《手册》](./爱比克泰德-手册.md) | 7 |
-| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 11 |
-| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 8 |
-| [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 10 |
-| [行为金融论文](./行为金融论文.md) | 12 |
+| [塞涅卡《致卢基里乌斯书信》](./塞涅卡.md) | 12 |
+| [马可·奥勒留《沉思录》](./马可·奥勒留.md) | 9 |
+| [霍华德·马克斯备忘录](./霍华德·马克斯-备忘录.md) | 12 |
+| [行为金融论文](./行为金融论文.md) | 13 |
 
 ## 按主题线
 
-### 交易心理学（29）
+### 交易心理学（31）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -48,11 +48,12 @@
 | [HM-08](./霍华德·马克斯-备忘录.md#hm-08) | The more I've thought about it since writing Liquidity, the … | 霍华德·马克斯备忘录 Selling Out (2022)，第2页 |
 | [HM-09](./霍华德·马克斯-备忘录.md#hm-09) | There certainly are good reasons for selling, but they have … | 霍华德·马克斯备忘录 Selling Out (2022)，第5页，When Should Investors Sell? 一节 |
 | [HM-10](./霍华德·马克斯-备忘录.md#hm-10) | Being too far ahead of your time is indistinguishable from … | 霍华德·马克斯备忘录 Dare to Be Great II (2014)，第8页 |
+| [HM-12](./霍华德·马克斯-备忘录.md#hm-12) | successful investing requires the ability to look wrong for … | 霍华德·马克斯备忘录 Dare to Be Great II (2014)，第9页，倒数第二段 |
 | [BEH-01](./行为金融论文.md#beh-01) | Individual investors who hold common stocks directly pay a … | Barber & Odean (2000), Journal of Finance 55(2)，摘要 |
 | [BEH-02](./行为金融论文.md#beh-02) | Overconfidence can explain high trading levels and the … | Barber & Odean (2000), Journal of Finance 55(2)，摘要 |
 | [BEH-03](./行为金融论文.md#beh-03) | First, investors are assumed to be 'loss averse' meaning … | Benartzi & Thaler (1995), Quarterly Journal of Economics 110(1)，NBER 工作论文 w4369（1993）摘要 |
 | [BEH-04](./行为金融论文.md#beh-04) | These heuristics are highly economical and usually … | Tversky & Kahneman (1974), Science 185(4157)，摘要（PubMed 记录） |
-| [BEH-05](./行为金融论文.md#beh-05) | A salient characteristic of attitudes to changes in welfare … | Kahneman & Tversky (1979), Econometrica 47(2)，价值函数一节 |
+| [BEH-05](./行为金融论文.md#beh-05) | A salient characteristic of attitudes to changes in welfare … | Kahneman & Tversky (1979), Econometrica 47(2)，价值函数一节，第279页 |
 | [BEH-06](./行为金融论文.md#beh-06) | a general disposition to sell winners too early and hold … | Shefrin & Statman (1985), Journal of Finance 40(3)，摘要 |
 | [BEH-07](./行为金融论文.md#beh-07) | has been labeled the disposition effect by Shefrin and … | Odean (1998), Journal of Finance 53(5)，引言首段 |
 | [BEH-08](./行为金融论文.md#beh-08) | a stock that is up in value is more than 50 percent more … | Odean (1998), Journal of Finance 53(5)，Table I 及正文 |
@@ -60,8 +61,9 @@
 | [BEH-10](./行为金融论文.md#beh-10) | adjustment from an anchor, which is usually employed in … | Tversky & Kahneman (1974), Science 185(4157)，摘要（PubMed 记录），第三种启发式「调整与锚定」 |
 | [BEH-11](./行为金融论文.md#beh-11) | The investors who got the most frequent feedback (and thus … | Thaler, Tversky, Kahneman & Schwartz (1997), Quarterly Journal of Economics 112(2)，摘要（QJE 期刊页）末句 |
 | [BEH-12](./行为金融论文.md#beh-12) | We also present data from real money experiments supporting … | Thaler & Johnson (1990), Management Science 36(6)，摘要（INFORMS 期刊页） |
+| [BEH-13](./行为金融论文.md#beh-13) | This analysis suggests that a person who has not made peace … | Kahneman & Tversky (1979), Econometrica 47(2)，第287页，Shifts of Reference 一节 |
 
-### 哲学（26）
+### 哲学（28）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -83,6 +85,7 @@
 | [SE-09](./塞涅卡.md#se-09) | Everywhere means nowhere. When a person spends all his time … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第2封信 §2，Gummere 英译 |
 | [SE-10](./塞涅卡.md#se-10) | I never bring back home the same character that I took … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第7封信 §1，Gummere 英译 |
 | [SE-11](./塞涅卡.md#se-11) | a plant which is often moved can never grow strong. | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第2封信 §3，Gummere 英译，食物、药物、伤口比喻之后 |
+| [SE-12](./塞涅卡.md#se-12) | The most disgraceful kind of loss, however, is that due to … | 塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)，第1封信 §1 末句，Gummere 英译 |
 | [MA-01](./马可·奥勒留.md#ma-01) | For the present is the only thing of which a man can be … | 马可·奥勒留《沉思录》(Meditations)，第2卷 §14，George Long 英译 |
 | [MA-02](./马可·奥勒留.md#ma-02) | Take away thy opinion, and then there is taken away the … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §7，George Long 英译 |
 | [MA-03](./马可·奥勒留.md#ma-03) | If thou art pained by any external thing, it is not this … | 马可·奥勒留《沉思录》(Meditations)，第8卷 §47，George Long 英译 |
@@ -91,8 +94,9 @@
 | [MA-06](./马可·奥勒留.md#ma-06) | Remember too on every occasion which leads thee to vexation … | 马可·奥勒留《沉思录》(Meditations)，第4卷 §49 末，George Long 英译 |
 | [MA-07](./马可·奥勒留.md#ma-07) | Such as are thy habitual thoughts, such also will be the … | 马可·奥勒留《沉思录》(Meditations)，第5卷 §16，George Long 英译 |
 | [MA-08](./马可·奥勒留.md#ma-08) | For a man cannot lose either the past or the future: for … | 马可·奥勒留《沉思录》(Meditations)，第2卷 §14，George Long 英译，在 MA-01 之前 |
+| [MA-09](./马可·奥勒留.md#ma-09) | Is this one of the unnecessary things? | 马可·奥勒留《沉思录》(Meditations)，第4卷 §24，George Long 英译 |
 
-### 价值投资心法（31）
+### 价值投资心法（35）
 
 | 编号 | 原文（节选） | 出处 |
 |---|---|---|
@@ -105,6 +109,8 @@
 | [BF-1979-01](./巴菲特股东信.md#bf-1979-01) | Both our operating and investment experience cause us to … | 巴菲特 1979 年致股东信，Textiles and Retailing 一节，谈 Waumbec 收购之后 |
 | [BF-1979-02](./巴菲特股东信.md#bf-1979-02) | Thus, even a "stopped clock" can look like a growth stock … | 巴菲特 1979 年致股东信，1979 Operating Results 一节第3段末句 |
 | [BF-1979-03](./巴菲特股东信.md#bf-1979-03) | You do not adequately protect yourself by being half awake … | 巴菲特 1979 年致股东信，Insurance Investments 一节债券部分，mild degree of caution 那一段第2句 |
+| [BF-1980-01](./巴菲特股东信.md#bf-1980-01) | If a tree grows in a forest partially owned by us, but we … | 巴菲特 1980 年致股东信，Non-Controlled Ownership Earnings 一节，retained earnings 价值那一段末句 |
+| [BF-1980-02](./巴菲特股东信.md#bf-1980-02) | You may feel richer, but you won't eat richer. | 巴菲特 1980 年致股东信，Results for Owners 一节第1段末句（汉堡比喻） |
 | [BF-1987-01](./巴菲特股东信.md#bf-1987-01) | Without fail, Mr. Market appears daily and names a price at … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-02](./巴菲特股东信.md#bf-1987-02) | He doesn't mind being ignored. If his quotation is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
 | [BF-1987-03](./巴菲特股东信.md#bf-1987-03) | Mr. Market is there to serve you, not to guide you. It is … | 巴菲特 1987 年致股东信，Marketable Securities - Permanent Holdings |
@@ -124,9 +130,11 @@
 | [BF-1996-05](./巴菲特股东信.md#bf-1996-05) | Note that word "selected": You don't have to be an expert … | 巴菲特 1996 年致股东信，Common Stock Investments 一节靠后，紧接「evaluate selected businesses」一句之后 |
 | [BF-2000-02](./巴菲特股东信.md#bf-2000-02) | The line separating investment and speculation, which is … | 巴菲特 2000 年致股东信，Investments 一节，PDF 第13页（印刷页码14），"The line separating…" 段首句 |
 | [BF-2008-01](./巴菲特股东信.md#bf-2008-01) | Long ago, Ben Graham taught me that "Price is what you pay; … | 巴菲特 2008 年致股东信，开篇部分（Yardsticks 之前） |
+| [BF-2013-01](./巴菲特股东信.md#bf-2013-01) | Games are won by players who focus on the playing field – … | 巴菲特 2013 年致股东信，Some Thoughts About Investing 一节，要点列表第4条，PDF 第17页（印刷页 18） |
 | [GR-01](./格雷厄姆.md#gr-01) | Confronted with a like challenge to distill the secret of … | 格雷厄姆《聪明的投资者》，第20章开头 |
 | [HM-01](./霍华德·马克斯-备忘录.md#hm-01) | All of investing consists of dealing with the future, as … | 霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001)，开头部分 |
 | [HM-02](./霍华德·马克斯-备忘录.md#hm-02) | The most important thing is patient opportunism. | 霍华德·马克斯备忘录 The Most Important Thing (2003)，Patient opportunism 一节 |
+| [HM-11](./霍华德·马克斯-备忘录.md#hm-11) | The fact that something's cheap doesn't mean it's going to … | 霍华德·马克斯备忘录 Dare to Be Great II (2014)，第8页，紧接 HM-10 |
 
 ## 未收录
 

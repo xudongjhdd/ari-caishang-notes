@@ -187,12 +187,53 @@
       "风险提醒往往早就出现过，难的是从「知道」走到「照着做」"
     ],
     "used_in": [
-      "股东信精读-1979"
+      "股东信精读-1979",
+      "心法-08-半醒"
     ],
     "tags": [
       "知行",
       "风险",
       "认错"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1980-01",
+    "source": "巴菲特 1980 年致股东信",
+    "locator": "Non-Controlled Ownership Earnings 一节，retained earnings 价值那一段末句",
+    "original": "If a tree grows in a forest partially owned by us, but we don't record the growth in our financial statements, we still own part of the tree.",
+    "zh": "（译文）如果一棵树长在一片我们拥有部分产权的林子里，就算我们的财务报表没有记下它的生长，那棵树也还是有我们的一份。",
+    "url": "https://www.berkshirehathaway.com/letters/1980.html",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "参股公司留下没分的利润，报表上看不见，但价值并没有消失",
+      "看一家公司，别只看分到手的钱，也看看它替你留下并继续用着的那部分"
+    ],
+    "used_in": [],
+    "tags": [
+      "留存收益",
+      "参股公司",
+      "报表与实质"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1980-02",
+    "source": "巴菲特 1980 年致股东信",
+    "locator": "Results for Owners 一节第1段末句（汉堡比喻）",
+    "original": "You may feel richer, but you won't eat richer.",
+    "zh": "（译文）你也许觉得自己更有钱了，但你能吃到的并不会变多。",
+    "url": "https://www.berkshirehathaway.com/letters/1980.html",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "账户数字涨了，不等于能换到的东西变多了；真正算数的是购买力",
+      "用汉堡这样的实物去量收益，比看百分比直观"
+    ],
+    "used_in": [],
+    "tags": [
+      "购买力",
+      "通胀",
+      "真实收益"
     ],
     "line": "价值投资心法"
   },
@@ -509,7 +550,9 @@
       "「懒」在投资里为什么可能是优点：少动=少犯错的机会",
       "勤奋用在研究上，懒用在交易上"
     ],
-    "used_in": [],
+    "used_in": [
+      "心法-06-不动"
+    ],
     "tags": [
       "不操作",
       "懒",
@@ -611,7 +654,9 @@
       "「什么都不做」为什么这么难：人天生觉得行动=负责",
       "把「今天没交易」当成一种主动决定来记录"
     ],
-    "used_in": [],
+    "used_in": [
+      "心法-06-不动"
+    ],
     "tags": [
       "不操作",
       "耐心",
@@ -790,6 +835,28 @@
     "line": "价值投资心法"
   },
   {
+    "id": "BF-2013-01",
+    "source": "巴菲特 2013 年致股东信",
+    "locator": "Some Thoughts About Investing 一节，要点列表第4条，PDF 第17页（印刷页 18）",
+    "original": "Games are won by players who focus on the playing field – not by those whose eyes are glued to the scoreboard.",
+    "zh": "（译文）比赛是盯着场上局势的人赢下来的，不是眼睛粘在记分牌上的人。",
+    "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "股价就是记分牌，公司本身的经营才是场上的比赛；每天盯着分数，容易忘了看比赛",
+      "跌了先问生意有没有变，而不是先看跌了多少"
+    ],
+    "used_in": [
+      "心法-07-价格与理由"
+    ],
+    "tags": [
+      "价格与价值",
+      "关注点",
+      "报价"
+    ],
+    "line": "价值投资心法"
+  },
+  {
     "id": "GR-01",
     "source": "格雷厄姆《聪明的投资者》",
     "locator": "第20章开头",
@@ -908,7 +975,9 @@
       "别人都在赚的时候不跟，会显得很傻：能不能接受",
       "逆向思考的代价首先是社交上的不舒服"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-11-非共识"
+    ],
     "tags": [
       "从众",
       "被看傻",
@@ -970,7 +1039,9 @@
       "盯盘的时间也是成本：一天看 50 次行情花掉了什么",
       "时间是复利唯一的燃料"
     ],
-    "used_in": [],
+    "used_in": [
+      "哲学-09-机会成本"
+    ],
     "tags": [
       "时间",
       "注意力",
@@ -1012,7 +1083,9 @@
       "希望和恐惧拴在同一根链子上：盼涨越狠，怕跌越狠",
       "目标价定得越高，持有过程越煎熬"
     ],
-    "used_in": [],
+    "used_in": [
+      "哲学-08-希望与恐惧"
+    ],
     "tags": [
       "希望",
       "恐惧",
@@ -1196,6 +1269,26 @@
     "line": "哲学"
   },
   {
+    "id": "SE-12",
+    "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+    "locator": "第1封信 §1 末句，Gummere 英译",
+    "original": "The most disgraceful kind of loss, however, is that due to carelessness.",
+    "zh": "（译文）然而，最丢人的一种损失，是因为不上心造成的。",
+    "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "时间不是一下子没的，多半是在不上心的时候一点点溜走的",
+      "与 SE-01 同一封信：谈时间，也谈人怎么对待时间"
+    ],
+    "used_in": [],
+    "tags": [
+      "时间",
+      "机会成本",
+      "不上心"
+    ],
+    "line": "哲学"
+  },
+  {
     "id": "MA-01",
     "source": "马可·奥勒留《沉思录》(Meditations)",
     "locator": "第2卷 §14，George Long 英译",
@@ -1269,7 +1362,9 @@
       "晒收益、怕被笑：别人的眼光怎么影响了买卖",
       "不敢认错卖出，有时是怕面子不是怕亏钱"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-11-非共识"
+    ],
     "tags": [
       "他人眼光",
       "面子",
@@ -1362,6 +1457,28 @@
     "line": "哲学"
   },
   {
+    "id": "MA-09",
+    "source": "马可·奥勒留《沉思录》(Meditations)",
+    "locator": "第4卷 §24，George Long 英译",
+    "original": "Is this one of the unnecessary things?",
+    "zh": "（译文）这是不是一件不必要的事？",
+    "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "每天刷很多次行情之前，先问一句：这一次是必要的吗",
+      "省下不必要的动作，也省下不必要的念头，心里会松一些"
+    ],
+    "used_in": [
+      "哲学-09-机会成本"
+    ],
+    "tags": [
+      "必要与否",
+      "时间",
+      "专注"
+    ],
+    "line": "哲学"
+  },
+  {
     "id": "HM-01",
     "source": "霍华德·马克斯备忘录 You Can't Predict. You Can Prepare. (2001)",
     "locator": "开头部分",
@@ -1415,7 +1532,9 @@
       "想要和别人不一样的结果，就得忍受和别人不一样的孤独",
       "逆向不是为反而反：孤独只是代价，不是证明"
     ],
-    "used_in": [],
+    "used_in": [
+      "心理-11-非共识"
+    ],
     "tags": [
       "非共识",
       "逆向",
@@ -1546,7 +1665,8 @@
       "可与 HM-08 对照：涨了或跌了都不是理由；好理由要落到投资本身"
     ],
     "used_in": [
-      "心理-05-卖出理由"
+      "心理-05-卖出理由",
+      "心法-07-价格与理由"
     ],
     "tags": [
       "卖出",
@@ -1567,11 +1687,57 @@
       "买得便宜也不等于马上会涨；可以在地下室里躺很久，这段时间看起来就跟买错了一样",
       "对了但太早，仍然可能熬不住：时机本身也是风险"
     ],
-    "used_in": [],
+    "used_in": [
+      "心法-05-太早"
+    ],
     "tags": [
       "时机",
       "耐心",
       "被看傻"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "HM-11",
+    "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014)",
+    "locator": "第8页，紧接 HM-10",
+    "original": "The fact that something's cheap doesn't mean it's going to appreciate tomorrow; it can languish in the bargain basement.",
+    "zh": "（译文）一样东西便宜，不代表它明天就会涨；它可能在打折区里一躺就是很久。",
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "便宜只说明价格低，不说明什么时候会被重新定价",
+      "买了便宜的东西之后迟迟不动，不一定是看错了"
+    ],
+    "used_in": [
+      "心法-05-太早"
+    ],
+    "tags": [
+      "便宜",
+      "时机",
+      "耐心"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "HM-12",
+    "source": "霍华德·马克斯备忘录 Dare to Be Great II (2014)",
+    "locator": "第9页，倒数第二段",
+    "original": "successful investing requires the ability to look wrong for a while and survive some mistakes.",
+    "zh": "（译文）成功的投资，需要能在一段时间里看起来是错的，也能挺过一些失误。",
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-04-08-dare-to-be-great-ii.pdf",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "和别人不一样的判断，往往要先熬过一段「看起来错了」的日子",
+      "能不能扛住账面难看的阶段，本身就是投资能力的一部分"
+    ],
+    "used_in": [
+      "心法-05-太早"
+    ],
+    "tags": [
+      "看起来错了",
+      "非共识",
+      "耐心"
     ],
     "line": "交易心理学"
   },
@@ -1663,11 +1829,11 @@
   {
     "id": "BEH-05",
     "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
-    "locator": "价值函数一节",
+    "locator": "价值函数一节，第279页",
     "original": "A salient characteristic of attitudes to changes in welfare is that losses loom larger than gains.",
     "zh": "（译文）人们对财富变化的态度有个显著特点：损失看起来比收益更大。",
-    "url": "https://doi.org/10.2307/1914185",
-    "verified_on": "2026-11-09",
+    "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+    "verified_on": "2026-12-16",
     "angles": [
       "亏一千和赚一千，感受为什么不对称",
       "参考点常常是买入价（这是延伸，不是论文原话）"
@@ -1688,8 +1854,8 @@
     "locator": "摘要",
     "original": "a general disposition to sell winners too early and hold losers too long",
     "zh": "（译文）一种普遍倾向：赚钱的太早卖，亏钱的拿太久。",
-    "url": "https://doi.org/10.1111/j.1540-6261.1985.tb05002.x",
-    "verified_on": "2026-11-09",
+    "url": "https://afajof.org/issue/volume-40-issue-3/",
+    "verified_on": "2026-12-16",
     "angles": [
       "「处置效应」这个名字的来历",
       "四个解释：心理账户、怕后悔、自我控制、税"
@@ -1821,6 +1987,28 @@
       "赌场的钱效应",
       "先前盈亏",
       "风险偏好"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-13",
+    "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+    "locator": "第287页，Shifts of Reference 一节",
+    "original": "This analysis suggests that a person who has not made peace with his losses is likely to accept gambles that would be unacceptable to him otherwise.",
+    "zh": "（译文）这个分析表明，一个还没和自己的损失和解的人，可能会接受一些他原本不会接受的赌局。",
+    "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+    "verified_on": "2026-12-16",
+    "angles": [
+      "亏了还没认账的时候，人更容易想「赌一把翻回来」",
+      "「等回本」之外的另一种反应：不是不动，而是加大赌注"
+    ],
+    "used_in": [
+      "心理-03-回本"
+    ],
+    "tags": [
+      "损失",
+      "参考点",
+      "冒险"
     ],
     "line": "交易心理学"
   }
