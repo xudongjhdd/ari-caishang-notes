@@ -1089,5 +1089,60 @@
       }
     ],
     "file": "价值投资心法/2026-12-16-看出了问题为什么还是没动手.md"
+  },
+  {
+    "title": "花掉的时间，为什么很少被记进账里？",
+    "line": "哲学",
+    "date": "2026-12-16",
+    "time": "12:51",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421214687"
+    },
+    "quotes": [
+      {
+        "id": "SE-01",
+        "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+        "locator": "第1封信 §3，Gummere 英译",
+        "original": "Nothing, Lucilius, is ours, except time.",
+        "zh": "卢基里乌斯，除了时间，没有什么是我们的。",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_1",
+        "note": "2026-12-16 curl 逐字核对一致。"
+      },
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §24，George Long 英译",
+        "original": "Is this one of the unnecessary things?",
+        "zh": "这是不是一件不必要的事？",
+        "url": "https://en.wikisource.org/wiki/The_Thoughts_of_the_Emperor_Marcus_Aurelius_Antoninus/Book_IV",
+        "note": "金句库未收，2026-12-16 新核；Wikisource 与 MIT 版均命中。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》第1封信",
+        "locator": "§1",
+        "original": "The most disgraceful kind of loss, however, is that due to carelessness.",
+        "note": "转述"
+      },
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》第1封信",
+        "locator": "§3",
+        "original": "They allow the cheapest and most useless things, which can easily be replaced, to be charged in the reckoning, after they have acquired them; but they never regard themselves as in debt when they have received some of that precious commodity,—time!",
+        "note": "记账比喻，转述"
+      },
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》第1封信",
+        "locator": "§4",
+        "original": "I cannot boast that I waste nothing, but I can at least tell you what I am wasting, and the cause and manner of the loss",
+        "note": "转述"
+      },
+      {
+        "source": "马可·奥勒留《沉思录》第4卷 §24",
+        "locator": "§24",
+        "original": "Occupy thyself with few things, says the philosopher, if thou wouldst be tranquil.—But consider if it would not be better to say, Do what is necessary ... Now a man should take away not only unnecessary acts, but also unnecessary thoughts, for thus superfluous acts will not follow after.",
+        "note": "转述"
+      }
+    ],
+    "file": "哲学/2026-12-16-花掉的时间为什么很少被记进账里.md"
   }
 ]
