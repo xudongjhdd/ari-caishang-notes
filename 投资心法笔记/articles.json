@@ -1183,5 +1183,65 @@
       }
     ],
     "file": "交易心理学/2026-12-16-看法和多数人不一样的时候难熬的是什么.md"
+  },
+  {
+    "title": "股价晃得厉害，就等于风险大吗？",
+    "line": "价值投资心法",
+    "date": "2026-12-17",
+    "time": "11:46",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421347261"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 1993 年致股东信",
+        "locator": "Common Stock Investments",
+        "original": "In stating this opinion, we define risk, using dictionary terms, as \"the possibility of loss or injury.\"",
+        "zh": "遭受损失或伤害的可能性。",
+        "url": "https://www.berkshirehathaway.com/letters/1993.html",
+        "note": "2026-12-17 curl 官网原信逐字核对一致；文中只引引号内短语。"
+      },
+      {
+        "source": "霍华德·马克斯备忘录 Risk Revisited (2014)",
+        "locator": "第1页，What Risk Really Means",
+        "original": "We can ride out volatility, but we never get a chance to undo a permanent loss.",
+        "zh": "波动我们熬得过去，永久的损失却没有机会挽回。",
+        "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-09-03-risk-revisited.pdf",
+        "note": "2026-12-17 下载 Oaktree 官网 PDF 逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 1993 年致股东信",
+        "locator": "Common Stock Investments",
+        "original": "For example, under beta-based theory, a stock that has dropped very sharply compared to the market - as had Washington Post when we bought it in 1973 - becomes \"riskier\" at the lower price than it was at the higher price.",
+        "note": "转述"
+      },
+      {
+        "source": "霍华德·马克斯备忘录 Risk Revisited (2014)",
+        "locator": "第1页",
+        "original": "I don't think most investors fear volatility. In fact, I've never heard anyone say, \"The prospective return isn't high enough to warrant bearing all that volatility.\" What they fear is the possibility of permanent loss.",
+        "note": "转述"
+      },
+      {
+        "source": "霍华德·马克斯备忘录 Risk Revisited (2014)",
+        "locator": "第10页",
+        "original": "And in the short run, it can be very hard to differentiate between a downward fluctuation and a permanent loss. Often this can really be done only in retrospect.",
+        "note": "转述"
+      },
+      {
+        "source": "巴菲特 1987 年致股东信",
+        "locator": "Marketable Securities - Other",
+        "original": "He can be hurt by such volatility only if he is forced, by either financial or psychological pressures, to sell at untoward times.",
+        "note": "转述（金句库 BF-1987-05）"
+      },
+      {
+        "source": "巴菲特 1996 年致股东信",
+        "locator": "Insurance Operations - Super-Cat Insurance",
+        "original": "Charlie and I would much rather earn a lumpy 15% over time than a smooth 12%.",
+        "note": "转述，原语境为超级巨灾保险带来的利润波动"
+      }
+    ],
+    "file": "价值投资心法/2026-12-17-股价晃得厉害就等于风险大吗.md"
   }
 ]
