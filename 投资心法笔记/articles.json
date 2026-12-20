@@ -1271,5 +1271,42 @@
       }
     ],
     "file": "交易心理学/2026-12-18-从高点跌了一半为什么就显得「便宜」了.md"
+  },
+  {
+    "title": "菜还没转到面前，为什么手已经伸出去了？",
+    "line": "哲学",
+    "date": "2026-12-20",
+    "time": "10:47",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421639492"
+    },
+    "quotes": [
+      {
+        "id": "EP-07",
+        "source": "爱比克泰德《手册》(Enchiridion)",
+        "locator": "第15章，Elizabeth Carter 英译",
+        "original": "Is it not yet come? Don't stretch your desire towards it, but wait till it reaches you.",
+        "zh": "还没转到你面前吗？别把欲望伸过去，等它到了你再接。",
+        "url": "https://classics.mit.edu/Epictetus/epicench.html",
+        "note": "2026-12-20 经 MIT Classics 原文页面再次逐字核对"
+      },
+      {
+        "source": "爱比克泰德《手册》(Enchiridion)",
+        "locator": "第15章，Elizabeth Carter 英译",
+        "original": "Does it pass by you? Don't stop it.",
+        "zh": "转过去了吗？别拦着它。",
+        "url": "https://classics.mit.edu/Epictetus/epicench.html",
+        "note": "同章紧接前句，2026-12-20 MIT Classics 原文逐字核对"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "爱比克泰德《手册》(Enchiridion)",
+        "locator": "第15章，Elizabeth Carter 英译",
+        "original": "Remember that you must behave in life as at a dinner party. Is anything brought around to you? Put out your hand and take your share with moderation.",
+        "note": "宴会与适可而止比喻，转述"
+      }
+    ],
+    "file": "哲学/2026-12-20-菜还没转到面前为什么手已经伸出去了.md"
   }
 ]
