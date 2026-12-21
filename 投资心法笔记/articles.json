@@ -1308,5 +1308,41 @@
       }
     ],
     "file": "哲学/2026-12-20-菜还没转到面前为什么手已经伸出去了.md"
+  },
+  {
+    "title": "亏了还没认账的时候，为什么反而更想赌一把？",
+    "line": "交易心理学",
+    "date": "2026-12-21",
+    "time": "11:48",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421715225"
+    },
+    "quotes": [
+      {
+        "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+        "locator": "p. 268, The Reflection Effect, Table I (Problem 3 & 3')",
+        "original": "In Problem 3', for example, the majority of subjects were willing to accept a risk of .80 to lose 4,000, in preference to a sure loss of 3,000, although the gamble has a lower expected value.",
+        "zh": "在赚钱情境（Problem 3，N=95）中，80% 选稳拿 3000 而不是 80% 机会赢 4000；在亏钱情境（Problem 3'，N=95）中，92% 宁愿冒 80% 亏 4000 的风险也不愿确定亏 3000，尽管赌局期望值更差。",
+        "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+        "note": "原文扫描 PDF 第 7 页（刊页 p. 268）逐字核对"
+      },
+      {
+        "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+        "locator": "p. 287, Shifts of Reference",
+        "original": "This analysis suggests that a person who has not made peace with his losses is likely to accept gambles that would be unacceptable to him otherwise.",
+        "zh": "一个还没和自己的损失和解的人，很可能会接受他平时根本不会接受的赌局。",
+        "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+        "note": "原文扫描 PDF 第 26 页（刊页 p. 287）逐字核对"
+      },
+      {
+        "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+        "locator": "p. 287, Shifts of Reference",
+        "original": "The explicit formulation of decision problems in terms of final assets is perhaps the most effective procedure for eliminating risk seeking in the domain of losses.",
+        "zh": "明确地按最终总资产来表述决策问题，或许是消除亏损区间冒险倾向最有效的办法。",
+        "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+        "note": "原文扫描 PDF 第 26 页（刊页 p. 287）逐字核对"
+      }
+    ],
+    "file": "交易心理学/2026-12-21-亏了还没认账的时候为什么反而更想赌一把.md"
   }
 ]
