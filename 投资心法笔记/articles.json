@@ -1344,5 +1344,59 @@
       }
     ],
     "file": "交易心理学/2026-12-21-亏了还没认账的时候为什么反而更想赌一把.md"
+  },
+  {
+    "title": "账户里的数字涨了，能换到的东西变多了吗？",
+    "line": "价值投资心法",
+    "date": "2026-12-22",
+    "time": "11:18",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421840807"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners 第1段第2句",
+        "original": "For only gains in purchasing power represent real earnings on investment.",
+        "zh": "因为只有购买力的增加，才算投资上的真实收益。",
+        "url": "https://www.berkshirehathaway.com/letters/1980.html",
+        "note": "2026-12-22 下载官网原文，空白合并后精确匹配，逐字一致。"
+      },
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners 第1段末句（金句库 BF-1980-02）",
+        "original": "You may feel richer, but you won’t eat richer.",
+        "zh": "你也许觉得自己更有钱了，但你能吃到的并不会变多。",
+        "url": "https://www.berkshirehathaway.com/letters/1980.html",
+        "note": "2026-12-22 下载官网原文精确匹配，逐字一致；won’t 为弯撇号。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners 第1段",
+        "original": "If you (a) forego ten hamburgers to purchase an investment; (b) receive dividends which, after tax, buy two hamburgers; and (c) receive, upon sale of your holdings, after-tax proceeds that will buy eight hamburgers, then (d) you have had no real income from your investment, no matter how much it appreciated in dollars.",
+        "note": "转述汉堡例子，原文精确匹配"
+      },
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners",
+        "original": "the remaining 10% leaves the owners of the business with only 98% of the purchasing power they possessed at the start of the year - even though they have not spent a penny of their “earnings”",
+        "note": "转述 12% 通胀、20% ROE、50% 税率、98% 购买力，原文精确匹配"
+      },
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners，thrifty wage earner",
+        "original": "A thrifty wage earner, likewise, could achieve regular annual increases in his total income without ever getting a pay increase",
+        "note": "转述，原文精确匹配"
+      },
+      {
+        "source": "巴菲特 1980 年致股东信",
+        "locator": "Results for Owners，truly indexed",
+        "original": "Only a few businesses come close to exhibiting this ability. And Berkshire Hathaway isn’t one of them.",
+        "note": "转述，原文精确匹配"
+      }
+    ],
+    "file": "价值投资心法/2026-12-22-账户里的数字涨了能换到的东西变多了吗.md"
   }
 ]
