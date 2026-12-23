@@ -1398,5 +1398,42 @@
       }
     ],
     "file": "价值投资心法/2026-12-22-账户里的数字涨了能换到的东西变多了吗.md"
+  },
+  {
+    "title": "你怕的那种最坏情况，真的算过吗？",
+    "line": "哲学",
+    "date": "2026-12-23",
+    "time": "12:47",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/421996251"
+    },
+    "quotes": [
+      {
+        "id": "SE-13",
+        "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+        "locator": "第18封信 §5，Gummere 英译",
+        "original": "Is this the condition that I feared?",
+        "zh": "这就是我当初害怕的处境吗？",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18",
+        "note": "2026-12-23 经 Wikisource 原文页面再次逐字核对"
+      },
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+        "locator": "第18封信 §7，Gummere 英译",
+        "original": "Endure all this for three or four days at a time, sometimes for more, so that it may be a test of yourself instead of a mere hobby.",
+        "zh": "每次忍上三四天，有时更久一点，让它成为对自己的测试，而不只是一场消遣。",
+        "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18",
+        "note": "2026-12-23 经 Wikisource 原文页面逐字核对"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+        "locator": "第18封信 §5，Gummere 英译",
+        "original": "Set aside a certain number of days, during which you shall be content with the scantiest and cheapest fare, with coarse and rough dress, saying to yourself the while:",
+        "note": "吃最便宜简单的饭菜、穿粗衣的练习，转述并说明引申到投资"
+      }
+    ],
+    "file": "哲学/2026-12-23-你怕的那种最坏情况真的算过吗.md"
   }
 ]
