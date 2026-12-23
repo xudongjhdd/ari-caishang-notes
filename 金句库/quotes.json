@@ -229,13 +229,100 @@
       "账户数字涨了，不等于能换到的东西变多了；真正算数的是购买力",
       "用汉堡这样的实物去量收益，比看百分比直观"
     ],
-    "used_in": [],
+    "used_in": [
+      "心法-10-汉堡"
+    ],
     "tags": [
       "购买力",
       "通胀",
       "真实收益"
     ],
     "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1980-03",
+    "source": "巴菲特 1980 年致股东信",
+    "locator": "Results for Owners 一节第1段第2句，汉堡比喻之前",
+    "original": "For only gains in purchasing power represent real earnings on investment.",
+    "zh": "（译文）因为只有购买力的增加，才算得上投资的真实收益。",
+    "url": "https://www.berkshirehathaway.com/letters/1980.html",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "账面数字涨了不算数，能换到的东西变多了才算",
+      "和 BF-1980-02 连读：前一句给判断标准，后一句用汉堡说结果"
+    ],
+    "used_in": [
+      "心法-10-汉堡"
+    ],
+    "tags": [
+      "购买力",
+      "通胀",
+      "真实收益"
+    ],
+    "line": "价值投资心法"
+  },
+  {
+    "id": "BF-1981-01",
+    "source": "巴菲特 1981 年致股东信",
+    "locator": "General Acquisition Behavior",
+    "original": "We’ve observed many kisses but very few miracles.",
+    "zh": "（试译）我们见过很多吻，但奇迹没见过几个。",
+    "url": "https://www.berkshirehathaway.com/letters/1981.html",
+    "verified_on": "2026-12-19",
+    "angles": [
+      "高溢价并购往往高估了管理层改造差生意的本事"
+    ],
+    "used_in": [
+      "股东信精读-1981"
+    ],
+    "tags": [
+      "并购",
+      "管理层",
+      "好生意"
+    ],
+    "line": "股东信精读"
+  },
+  {
+    "id": "BF-1981-02",
+    "source": "巴菲特 1981 年致股东信",
+    "locator": "Berkshire Acquisition Objectives",
+    "original": "The empire would have been larger, but the citizenry would have been poorer.",
+    "zh": "（试译）帝国会更大，但国民会更穷。",
+    "url": "https://www.berkshirehathaway.com/letters/1981.html",
+    "verified_on": "2026-12-19",
+    "angles": [
+      "公司做大不等于股东变富，并购要看每股内在价值"
+    ],
+    "used_in": [
+      "股东信精读-1981"
+    ],
+    "tags": [
+      "并购",
+      "规模",
+      "股东回报"
+    ],
+    "line": "股东信精读"
+  },
+  {
+    "id": "BF-1981-03",
+    "source": "巴菲特 1981 年致股东信",
+    "locator": "Equity Value-Added",
+    "original": "For inflation acts as a gigantic corporate tapeworm.",
+    "zh": "（试译）因为通胀就像一条寄生在企业里的巨大绦虫。",
+    "url": "https://www.berkshirehathaway.com/letters/1981.html",
+    "verified_on": "2026-12-19",
+    "angles": [
+      "高通胀会先吃掉平庸企业的利润，逼它们不断追加资本维持原地踏步"
+    ],
+    "used_in": [
+      "股东信精读-1981"
+    ],
+    "tags": [
+      "通胀",
+      "资本开支",
+      "好生意"
+    ],
+    "line": "股东信精读"
   },
   {
     "id": "BF-1985-01",
@@ -623,6 +710,28 @@
     "line": "价值投资心法"
   },
   {
+    "id": "BF-1993-01",
+    "source": "巴菲特 1993 年致股东信",
+    "locator": "Common Stock Investments 一节",
+    "original": "In stating this opinion, we define risk, using dictionary terms, as \"the possibility of loss or injury.\"",
+    "zh": "（译文）说这个看法时，我们按字典的意思来定义风险，即「遭受损失或伤害的可能性」。",
+    "url": "https://www.berkshirehathaway.com/letters/1993.html",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "风险是亏钱的可能性，不是价格晃得厉害",
+      "下一段讲学院派用波动定义风险，可对照读"
+    ],
+    "used_in": [
+      "心法-09-波动与风险"
+    ],
+    "tags": [
+      "风险",
+      "波动",
+      "定义"
+    ],
+    "line": "价值投资心法"
+  },
+  {
     "id": "BF-1994-01",
     "source": "巴菲特 1994 年致股东信",
     "locator": "开篇部分（Ted Williams「happy zone」一段之后）",
@@ -857,6 +966,26 @@
     "line": "价值投资心法"
   },
   {
+    "id": "BF-2013-02",
+    "source": "巴菲特 2013 年致股东信",
+    "locator": "Some Thoughts About Investing 一节，要点列表第4条，PDF 第17页（印刷页 18）",
+    "original": "Stocks provide you minute-to-minute valuations for your holdings whereas I have yet to see a quotation for either my farm or the New York real estate.",
+    "zh": "（译文）股票会每分每秒给你的持仓报价，可我从没见过我的农场或那处纽约房产有人报价。",
+    "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "农场和房产没有每分钟的报价，主人也就不会天天被价格牵着走；股票有报价，是方便还是干扰",
+      "下一段巴菲特说，这些乱晃的报价本该是股票投资者的巨大优势，只是有人把它用反了"
+    ],
+    "used_in": [],
+    "tags": [
+      "报价",
+      "价格与价值",
+      "关注点"
+    ],
+    "line": "价值投资心法"
+  },
+  {
     "id": "GR-01",
     "source": "格雷厄姆《聪明的投资者》",
     "locator": "第20章开头",
@@ -1019,9 +1148,34 @@
       "机会还没轮到你，先别因为别人盘子里有菜就伸筷子",
       "自选股里盯着还没看懂、也还没到合适价格的标的，和宴会上菜还没转到自己面前就伸手，是同一件事"
     ],
-    "used_in": [],
+    "used_in": [
+      "哲学-10-等菜转过来"
+    ],
     "tags": [
       "等待",
+      "欲望",
+      "斯多葛"
+    ],
+    "line": "哲学"
+  },
+  {
+    "id": "EP-08",
+    "source": "爱比克泰德《手册》(Enchiridion)",
+    "locator": "第15章，Elizabeth Carter 英译，EP-07 之前一句",
+    "original": "Does it pass by you? Don't stop it.",
+    "zh": "（译文）它从你面前转过去了吗？别拦着它。",
+    "url": "https://classics.mit.edu/Epictetus/epicench.html",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "错过的那一段涨幅已经转过去了，伸手去拦，常常是追在不舒服的位置",
+      "和 EP-07 连读：还没转到面前别伸手，转过去了也别拦"
+    ],
+    "used_in": [
+      "哲学-10-等菜转过来"
+    ],
+    "tags": [
+      "错过",
+      "追涨",
       "欲望",
       "斯多葛"
     ],
@@ -1287,6 +1441,27 @@
       "时间",
       "机会成本",
       "不上心"
+    ],
+    "line": "哲学"
+  },
+  {
+    "id": "SE-13",
+    "source": "塞涅卡《致卢基里乌斯书信》(Moral Letters to Lucilius)",
+    "locator": "第18封信 §5，Gummere 英译",
+    "original": "\"Is this the condition that I feared?\"",
+    "zh": "（译文）「这就是我当初害怕的处境吗？」",
+    "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_18",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "趁日子顺的时候，挑几天按最紧的日子过一过，再问自己：这就是我怕的吗",
+      "怕跌的时候，把最坏的情形具体写下来，看看它是不是真的承受不起"
+    ],
+    "used_in": [],
+    "tags": [
+      "恐惧",
+      "预演",
+      "练习",
+      "斯多葛"
     ],
     "line": "哲学"
   },
@@ -1744,6 +1919,28 @@
     "line": "交易心理学"
   },
   {
+    "id": "HM-13",
+    "source": "霍华德·马克斯备忘录 Risk Revisited (2014)",
+    "locator": "第1页，What Risk Really Means 一节",
+    "original": "We can ride out volatility, but we never get a chance to undo a permanent loss.",
+    "zh": "（译文）波动我们熬得过去，永久的损失却没有机会挽回。",
+    "url": "https://www.oaktreecapital.com/docs/default-source/memos/2014-09-03-risk-revisited.pdf",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "波动和永久损失要分开看：前者能等，后者回不来",
+      "前一段讲永久损失的两条来路，其中一条是本来暂时的下跌，因为人在低处卖掉而被锁死"
+    ],
+    "used_in": [
+      "心法-09-波动与风险"
+    ],
+    "tags": [
+      "风险",
+      "波动",
+      "永久损失"
+    ],
+    "line": "价值投资心法"
+  },
+  {
     "id": "BEH-01",
     "source": "Barber & Odean (2000), Journal of Finance 55(2)",
     "locator": "摘要",
@@ -2005,12 +2202,58 @@
       "「等回本」之外的另一种反应：不是不动，而是加大赌注"
     ],
     "used_in": [
-      "心理-03-回本"
+      "心理-03-回本",
+      "心理-13-翻本"
     ],
     "tags": [
       "损失",
       "参考点",
       "冒险"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-14",
+    "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+    "locator": "第268页，The Reflection Effect 一节",
+    "original": "In Problem 3', for example, the majority of subjects were willing to accept a risk of .80 to lose 4,000, in preference to a sure loss of 3,000, although the gamble has a lower expected value.",
+    "zh": "（译文）例如在问题 3' 中，多数受试者宁愿接受 80% 的概率亏 4,000，也不愿确定地亏 3,000，尽管这个赌局的期望值更低。",
+    "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "面对确定的亏损，多数人宁可去赌一个期望更差的结果",
+      "和镜像的问题 3 对照：赚钱时多数人选稳妥，亏钱时多数人选冒险"
+    ],
+    "used_in": [
+      "心理-13-翻本"
+    ],
+    "tags": [
+      "反射效应",
+      "损失",
+      "冒险"
+    ],
+    "line": "交易心理学"
+  },
+  {
+    "id": "BEH-15",
+    "source": "Kahneman & Tversky (1979), Econometrica 47(2)",
+    "locator": "第287页，Shifts of Reference 一节末句",
+    "original": "The explicit formulation of decision problems in terms of final assets is perhaps the most effective procedure for eliminating risk seeking in the domain of losses.",
+    "zh": "（译文）把决策问题明确地按最终资产来表述，也许是消除亏损情形下冒险倾向最有效的办法。",
+    "url": "https://kahneman.scholar.princeton.edu/sites/g/files/toruqf3831/files/kahneman/files/prospect_theory.pdf",
+    "verified_on": "2026-12-23",
+    "angles": [
+      "别盯着这一笔亏了多少，改看决定之后最终还剩多少",
+      "「如果今天手里只有这些现金，我会这么押吗」是把参考点挪回总资产的一种问法"
+    ],
+    "used_in": [
+      "心理-13-翻本"
+    ],
+    "tags": [
+      "参考点",
+      "损失",
+      "冒险",
+      "最终资产"
     ],
     "line": "交易心理学"
   }
