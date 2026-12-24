@@ -1435,5 +1435,34 @@
       }
     ],
     "file": "哲学/2026-12-23-你怕的那种最坏情况真的算过吗.md"
+  },
+  {
+    "title": "买卖得越勤，为什么账户反而容易跑输？",
+    "line": "交易心理学",
+    "date": "2026-12-24",
+    "time": "17:41",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/422200017"
+    },
+    "quotes": [
+      {
+        "source": "Barber & Odean (2000), The Journal of Finance 55(2)",
+        "locator": "Abstract (pp. 773-806)",
+        "original": "Overconfidence can explain high trading levels and the resulting poor performance of individual investors. Our central message is that trading is hazardous to your wealth.",
+        "zh": "过度自信可以解释散户的高交易量以及随之而来的糟糕业绩。我们最核心的结论是，交易有害你的财富。",
+        "url": "https://doi.org/10.1111/0022-1082.00226",
+        "note": "2026-12-24 经 Crossref 官方 Wiley 出版商元数据 API 原文摘要逐字核对"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "Barber & Odean (2000), The Journal of Finance 55(2)",
+        "locator": "Abstract (pp. 773-806)",
+        "original": "Of 66,465 households with accounts at a large discount broker during 1991 to 1996, those that trade most earn an annual return of 11.4 percent, while the market returns 17.9 percent. The average household earns an annual return of 16.4 percent, tilts its common stock investment toward high-beta, small, value stocks, and turns over 75 percent of its portfolio annually.",
+        "url": "https://doi.org/10.1111/0022-1082.00226",
+        "note": "文中 1991–1996 年 66,465 个家庭账户、年换手率 75%、市场 17.9% / 普通家庭 16.4% / 最频繁交易 11.4% 均来自此段摘要"
+      }
+    ],
+    "file": "交易心理学/2026-12-24-买卖得越勤为什么账户反而容易跑输.md"
   }
 ]
