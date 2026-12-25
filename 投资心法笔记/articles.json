@@ -1464,5 +1464,61 @@
       }
     ],
     "file": "交易心理学/2026-12-24-买卖得越勤为什么账户反而容易跑输.md"
+  },
+  {
+    "title": "股票每分钟都在报价，为什么反而让人坐不住？",
+    "line": "价值投资心法",
+    "date": "2026-12-25",
+    "time": "14:40",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/422324918"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第19页（印刷页 19，金句库 BF-2013-02）",
+        "original": "Stocks provide you minute-to-minute valuations for your holdings whereas I have yet to see a quotation for either my farm or the New York real estate.",
+        "zh": "股票每分钟都在给你的持仓报价，可他从没见过有人给他的农场或者那处纽约房产报价。",
+        "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+        "note": "2026-12-25 下载官网 PDF 提取文本逐字核对一致。"
+      },
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第19页（印刷页 19）",
+        "original": "It should be an enormous advantage for investors in stocks to have those wildly fluctuating valuations placed on their holdings – and for some investors, it is.",
+        "zh": "股价剧烈波动本来应该是股票投资者的巨大优势。",
+        "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+        "note": "2026-12-25 下载官网 PDF 提取文本逐字核对一致。"
+      },
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第19页（印刷页 19）",
+        "original": "Those people who can sit quietly for decades when they own a farm or apartment house too often become frenetic when they are exposed to a stream of stock quotations and accompanying commentators delivering an implied message of “Don’t just sit there, do something.” For these investors, liquidity is transformed from the unqualified benefit it should be to a curse.",
+        "zh": "那些拥有农场或公寓楼就能安安静静拿上几十年的人，一旦面对源源不断的股票报价，再加上旁边各种评论员明里暗里传递出「别光坐着，干点什么」的信号，往往就变得坐立难安。对这些人来说，流动性原本是实打实的好处，结果变成了一种诅咒。",
+        "url": "https://www.berkshirehathaway.com/letters/2013ltr.pdf",
+        "note": "2026-12-25 下载官网 PDF 提取文本逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第17页（印刷页 17）",
+        "original": "In 1986, I purchased a 400-acre farm, located 50 miles north of Omaha, from the FDIC... I knew nothing about operating a farm... Now, 28 years later... I still know nothing about farming and recently made just my second visit to the farm.",
+        "note": "转述 1986 年买 400 英亩农场、不懂种地、28 年只去看过两次，原文核对一致。"
+      },
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第18页（印刷页 18）",
+        "original": "In 1993, I made another small investment... a New York retail property adjacent to NYU... I joined a small group, including Larry and my friend Fred Rose, that purchased the parcel... I’ve yet to view the property.",
+        "note": "转述 1993 年合伙买纽约大学旁商业地产、一次没去看过，原文核对一致。"
+      },
+      {
+        "source": "巴菲特 2013 年致股东信",
+        "locator": "Some Thoughts About Investing 一节，PDF 第19页（印刷页 19）",
+        "original": "After all, if a moody fellow with a farm bordering my property yelled out a price every day to me at which he would either buy my farm or sell me his – and those prices varied widely over short periods of time depending on his mental state – how in the world could I be other than benefited by his erratic behavior? If his daily shout-out was ridiculously low, and I had some spare cash, I would buy his farm. If the number he yelled was absurdly high, I could either sell to him or just go on farming.",
+        "note": "转述脾气古怪的农场邻居每天喊价的比喻，原文核对一致。"
+      }
+    ],
+    "file": "价值投资心法/2026-12-25-股票每分钟都在报价为什么反而让人坐不住.md"
   }
 ]
