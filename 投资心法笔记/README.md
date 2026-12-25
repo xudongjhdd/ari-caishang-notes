@@ -52,6 +52,7 @@
 
 | 日期 | 标题 | 发布 |
 |---|---|---|
+| 2026-12-25 | [「别人贪婪时恐惧」，巴菲特为什么只说「试着」？](./价值投资心法/2026-12-25-「别人贪婪时恐惧」巴菲特为什么只说「试着」.md) | [雪球](https://xueqiu.com/9624362515/422351563) |
 | 2026-12-25 | [股票每分钟都在报价，为什么反而让人坐不住？](./价值投资心法/2026-12-25-股票每分钟都在报价为什么反而让人坐不住.md) | [雪球](https://xueqiu.com/9624362515/422324918) |
 | 2026-12-22 | [账户里的数字涨了，能换到的东西变多了吗？](./价值投资心法/2026-12-22-账户里的数字涨了能换到的东西变多了吗.md) | [雪球](https://xueqiu.com/9624362515/421840807) |
 | 2026-12-17 | [股价晃得厉害，就等于风险大吗？](./价值投资心法/2026-12-17-股价晃得厉害就等于风险大吗.md) | [雪球](https://xueqiu.com/9624362515/421347261) |
@@ -68,7 +69,7 @@
 
 ## 引用索引
 
-共 42 个出处，按被引用篇数排序。
+共 43 个出处，按被引用篇数排序。
 
 | 出处 | 引到的位置 | 用到它的文章 | 原文链接 |
 |---|---|---|---|
@@ -100,6 +101,7 @@
 | 巴菲特 1977 年致股东信 | Textile Operations 第1段；Insurance Underwriting 第3段末句 | [纪念巴菲特：一个读他股东信的人](./价值投资心法/2026-12-02-纪念巴菲特一个读他股东信的人.md) | [链接](https://www.berkshirehathaway.com/letters/1977.html) |
 | 巴菲特 1979 年致股东信 | Insurance Investments 一节债券部分 | [看出了问题，为什么还是没动手？](./价值投资心法/2026-12-16-看出了问题为什么还是没动手.md) | [链接](https://www.berkshirehathaway.com/letters/1979.html) |
 | 巴菲特 1980 年致股东信 | Results for Owners 第1段第2句；Results for Owners 第1段末句（金句库 BF-1980-02）；Results for Owners 第1段；Results for Owners；Results for Owners，thrifty wage earner；Results for Owners，truly indexed | [账户里的数字涨了，能换到的东西变多了吗？](./价值投资心法/2026-12-22-账户里的数字涨了能换到的东西变多了吗.md) | [链接](https://www.berkshirehathaway.com/letters/1980.html) |
+| 巴菲特 1986 年致股东信 | Marketable Securities 一节 | [「别人贪婪时恐惧」，巴菲特为什么只说「试着」？](./价值投资心法/2026-12-25-「别人贪婪时恐惧」巴菲特为什么只说「试着」.md) | [链接](https://www.berkshirehathaway.com/letters/1986.html) |
 | 巴菲特 1988 年致股东信 | Marketable Securities 一节，In 1988 we made major purchases of ... Freddie Mac and Coca Cola 一段；Marketable Securities 一节，同段，紧接 our favorite holding period is forever 之后；同段，紧接 We are just the opposite 之后；同段开头 | [最喜欢的持有期是永远，前面还有半句](./价值投资心法/2026-11-23-最喜欢的持有期是永远前面还有半句.md) | [链接](https://www.berkshirehathaway.com/letters/1988.html) |
 | 巴菲特 1990 年致股东信 | Marketable Securities 一节，持仓表之后第一句；Marketable Securities 一节，紧接 Lethargy 一句 | [什么都没做，为什么反而更累？](./价值投资心法/2026-12-13-什么都没做为什么反而更累.md) | [链接](https://www.berkshirehathaway.com/letters/1990.html) |
 | 巴菲特 1992 年致股东信 | 开头，谈到对未来十年市场回报的判断时；同段，引文前一句；同段，引文前 | [为什么我们这么爱听预测？](./交易心理学/2026-11-28-为什么我们这么爱听预测.md) | [链接](https://www.berkshirehathaway.com/letters/1992.html) |

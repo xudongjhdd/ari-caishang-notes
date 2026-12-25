@@ -1549,5 +1549,42 @@
       }
     ],
     "file": "哲学/2026-12-25-刷完一圈讨论再回来还是原来那个判断吗.md"
+  },
+  {
+    "title": "「别人贪婪时恐惧」，巴菲特为什么只说「试着」？",
+    "line": "价值投资心法",
+    "date": "2026-12-25",
+    "time": "17:20",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/422351563"
+    },
+    "quotes": [
+      {
+        "source": "巴菲特 1986 年致股东信",
+        "locator": "Marketable Securities 一节",
+        "original": "we have no idea - and never have had - whether the market is going to go up, down, or sideways in the near- or intermediate term future.",
+        "zh": "我们不知道，也从来不知道，市场在短期或中期会上涨、下跌，还是横盘。",
+        "url": "https://www.berkshirehathaway.com/letters/1986.html",
+        "note": "2026-12-25 下载官网原文逐字核对一致。"
+      },
+      {
+        "id": "BF-1986-01",
+        "source": "巴菲特 1986 年致股东信",
+        "locator": "Marketable Securities 一节",
+        "original": "Our goal is more modest: we simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.",
+        "zh": "我们的目标更朴素：别人贪婪时，我们试着恐惧；只有在别人恐惧时，我们才贪婪。",
+        "url": "https://www.berkshirehathaway.com/letters/1986.html",
+        "note": "2026-12-25 下载官网原文逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 1986 年致股东信",
+        "locator": "Marketable Securities 一节",
+        "original": "tax-exempt bonds... no equities that come close to meeting our tests... two super-contagious diseases, fear and greed... Stocks cannot forever outperform the businesses that underlie them.",
+        "note": "转述当年买免税债券、找不到合格股票、恐惧与贪婪两种病无法预判、当时华尔街一片兴奋、股票不可能无限期跑赢企业本身。"
+      }
+    ],
+    "file": "价值投资心法/2026-12-25-「别人贪婪时恐惧」巴菲特为什么只说「试着」.md"
   }
 ]
