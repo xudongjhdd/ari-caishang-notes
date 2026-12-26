@@ -1615,5 +1615,42 @@
       }
     ],
     "file": "交易心理学/2026-12-26-兴奋和费用为什么被巴菲特放在一起.md"
+  },
+  {
+    "title": "浪一直打过来，海岬为什么还站着？",
+    "line": "哲学",
+    "date": "2026-12-26",
+    "time": "15:47",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/422410251"
+    },
+    "quotes": [
+      {
+        "id": "MA-05",
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §49，George Long 英译",
+        "original": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+        "zh": "要像海岬那样，浪不停地打过来，它却稳稳立着，把周围汹涌的水势平息下去。",
+        "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
+        "note": "2026-12-26 下载 MIT Classics 页面逐字核对一致。"
+      },
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §49，George Long 英译",
+        "original": "Unhappy am I because this has happened to me.- Not so, but happy am I, though this has happened to me, because I continue free from pain, neither crushed by the present nor fearing the future.",
+        "zh": "我真不幸，因为这种事发生在我身上。不对，应该说，虽然这种事发生在我身上，我仍然是幸运的，因为我没有被痛苦困住，既没有被眼前的事压垮，也不害怕将来。",
+        "url": "https://classics.mit.edu/Antoninus/meditations.4.four.html",
+        "note": "2026-12-26 下载 MIT Classics 页面逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "马可·奥勒留《沉思录》(Meditations)",
+        "locator": "第4卷 §49，George Long 英译",
+        "original": "For such a thing as this might have happened to every man; but every man would not have continued free from pain on such an occasion.",
+        "note": "转述这样的事可能发生在任何人身上，但不是每个人遇到时都能不被痛苦困住。放到投资上已说明是引申。"
+      }
+    ],
+    "file": "哲学/2026-12-26-浪一直打过来海岬为什么还站着.md"
   }
 ]
