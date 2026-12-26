@@ -1586,5 +1586,34 @@
       }
     ],
     "file": "价值投资心法/2026-12-25-「别人贪婪时恐惧」巴菲特为什么只说「试着」.md"
+  },
+  {
+    "title": "兴奋和费用，为什么被巴菲特放在一起？",
+    "line": "交易心理学",
+    "date": "2026-12-26",
+    "time": "15:44",
+    "platforms": {
+      "雪球": "https://xueqiu.com/9624362515/422410161"
+    },
+    "quotes": [
+      {
+        "id": "BF-2004-01",
+        "source": "巴菲特 2004 年致股东信",
+        "locator": "开篇部分（Sector Results 之前），谈个人投资者为何跑输，PDF 第3页（印刷页 4）",
+        "original": "Investors should remember that excitement and expenses are their enemies.",
+        "zh": "投资者要记住，兴奋和费用都是他们的敌人。",
+        "url": "https://www.berkshirehathaway.com/letters/2004ltr.pdf",
+        "note": "2026-12-26 下载官网 PDF 逐字核对一致。"
+      }
+    ],
+    "mentions": [
+      {
+        "source": "巴菲特 2004 年致股东信",
+        "locator": "开篇部分（Sector Results 之前），PDF 第3页（印刷页 4）",
+        "original": "Over the 35 years, American business has delivered terrific results... An index fund that they never touched would have done the job. Instead many investors have had experiences ranging from mediocre to disastrous. There have been three primary causes: first, high costs, usually because investors traded excessively or spent far too much on investment management; second, portfolio decisions based on tips and fads rather than on thoughtful, quantified evaluation of businesses; and third, a start-and-stop approach to the market marked by untimely entries (after an advance has been long underway) and exits (after periods of stagnation or decline).",
+        "note": "转述 35 年美国企业成绩、指数基金不去碰就够了、投资者经历从平平到惨不忍睹，以及成本高、跟着消息和风潮、时进时出三个原因。下一句 fearful/greedy 未引用。"
+      }
+    ],
+    "file": "交易心理学/2026-12-26-兴奋和费用为什么被巴菲特放在一起.md"
   }
 ]
